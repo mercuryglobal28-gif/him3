@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-19T19:03:09+00:00",
+  "updated": "2026-12-19T23:09:30+00:00",
   "source_count": 1611,
   "validation_method": "ffmpeg_3_video_frames",
-  "discovered_count": 11676,
-  "donor_count": 15088,
+  "discovered_count": 11678,
+  "donor_count": 15095,
   "sources": {
     "denisskashin-children": 26,
     "denisskashin-cinema": 123,
@@ -23,7 +23,7 @@
     "country-ua": 155,
     "iptv-org-index": 11529,
     "iptv-org-raw": 13115,
-    "free-tv": 2157,
+    "free-tv": 2169,
     "country-iq": 58,
     "country-sa": 59,
     "country-eg": 31,
@@ -81,52 +81,54 @@
     "category-cooking": 63,
     "category-religious": 841
   },
-  "output_count": 8563,
-  "verified_count": 8563,
+  "output_count": 8594,
+  "verified_count": 8594,
   "stats": {
-    "from_cache": 343,
-    "unverified": 4724,
-    "from_denisskashin-index:100": 38,
-    "from_jekalich-smtk:100": 337,
+    "from_cache": 344,
+    "unverified": 4695,
+    "from_denisskashin-index:100": 52,
+    "from_jekalich-smtk:100": 329,
     "from_denisskashin-foreign:100": 2,
     "from_denisskashin-index:88": 1,
-    "from_denisskashin-cinema:100": 90,
-    "from_denisskashin-tv_series:100": 8,
+    "from_iptv-org-ru-alternatives:100": 3,
+    "from_denisskashin-cinema:100": 81,
+    "from_category-movies:100": 1,
     "from_category-music:100": 1,
-    "from_category-series:100": 2,
-    "from_category-sports:100": 5,
+    "from_category-series:100": 1,
+    "from_denisskashin-tv_series:100": 9,
     "from_denisskashin-cinema:89": 2,
-    "from_denisskashin-cinema:90": 1,
-    "from_denisskashin-hobby:100": 11,
-    "from_region-eur:100": 3,
-    "from_denisskashin-children:100": 13,
+    "from_denisskashin-cinema:90": 2,
+    "from_denisskashin-cinema:91": 1,
+    "from_denisskashin-discovery:100": 14,
+    "from_denisskashin-hobby:100": 12,
+    "from_denisskashin-children:100": 20,
     "from_denisskashin-children:90": 1,
-    "from_denisskashin-sport:100": 71,
-    "from_denisskashin-sport:93": 3,
-    "from_denisskashin-music:100": 10,
-    "from_denisskashin-discovery:100": 10,
+    "from_denisskashin-sport:100": 93,
+    "from_denisskashin-sport:88": 8,
+    "from_denisskashin-sport:93": 5,
+    "from_denisskashin-music:100": 11,
     "from_denisskashin-hobby:89": 2,
     "from_category-general:94": 1,
-    "from_denisskashin-sport:92": 3,
-    "from_denisskashin-sport:94": 1,
+    "from_denisskashin-sport:92": 4,
+    "from_denisskashin-sport:94": 4,
     "from_free-tv:95": 1,
-    "from_denisskashin-sport:90": 1,
+    "from_denisskashin-sport:90": 3,
     "from_denisskashin-sport:89": 1,
-    "from_denisskashin-sport:88": 6,
+    "from_jekalich-smtk:89": 2,
+    "from_denisskashin-sport:91": 3,
     "from_denisskashin-discovery:90": 1,
     "from_region-eur:89": 1,
-    "from_iptv-org-ru-alternatives:100": 1,
     "from_denisskashin-children:88": 1,
-    "from_original": 7569,
+    "from_original": 7553,
     "from_denisskashin-sport:97": 1,
     "from_free-tv:100": 13,
     "from_category-general:100": 1,
-    "from_category-animation:100": 1,
-    "from_category-movies:100": 1,
     "from_category-entertainment:100": 1,
+    "from_category-culture:100": 1,
+    "from_category-sports:100": 3,
     "from_category-cooking:100": 1,
     "from_category-documentary:100": 1,
-    "from_free-tv:93": 1,
+    "from_region-eur:100": 1,
     "from_region-eur:90": 1
   },
   "unverified_names": [
@@ -158,6 +160,7 @@
     "DW English",
     "US | FOX 5 LOCAL NY",
     "US | NBC 6 FL",
+    "Мир сериала HD",
     "Start Air HD",
     "Viju+ Comedy HD",
     "Viju+ Premiere HD",
@@ -177,8 +180,6 @@
     "Любимое Кино HD",
     "Русский Детектив",
     "Русский Иллюзион",
-    "Комедия",
-    "Наше HD",
     "Наше Мужское HD",
     "Наш Кинопоказ HD",
     "Plan B",
@@ -191,7 +192,6 @@
     "Блокбастер HD",
     "Shot HD",
     "Камеди HD",
-    "FlixSnip HD",
     "Trash HD",
     "Сапфир HD",
     "KION Хит HD",
@@ -250,14 +250,12 @@
     "MM UFO HD",
     "MM 007 HD",
     "MM Агата Кристи HD",
-    "MM Боевик Classic HD",
     "MM Боевик HD",
     "MM Вестерн HD",
     "MM Затмение HD",
     "MM История HD",
     "MM Катастрофа HD",
     "MM Киберпанк HD",
-    "MM Комедия Classic HD",
     "MM Комедия HD",
     "MM Криминал HD",
     "MM Крутые 90-е HD",
@@ -332,13 +330,10 @@
     "BCU Premiere Ultra 4K",
     "BCU Ultra 4K",
     "BCU Сваты 4K",
-    "Museum UHD",
     "MyZen 4K",
-    "Quadro 4K",
     "Russian Extreme Ultra",
     "MM Flip UHD",
     "MS Magic 4K",
-    "Детский мир",
     "Карусель +6",
     "Cartoon Network",
     "Nickelodeon HD",
@@ -415,7 +410,6 @@
     "Okko Футбол",
     "Хоккей HD",
     "KZ | Qazsport HD",
-    "KZ | Setanta Sports HD",
     "KZ | Setanta Sports 1 HD",
     "KZ | Setanta Sports 2 HD",
     "KZ | Q Sport League HD",
@@ -586,6 +580,7 @@
     "RTG HD",
     "Travel+Adventure HD",
     "Пёс и Ко",
+    "Телекафе HD",
     "Телепутешествия",
     "Поехали! HD",
     "КтоКуда",
@@ -708,7 +703,6 @@
     "UA | UPL.TV 3 HD",
     "DE | Dazn 1 HD (Backup)",
     "DE | Dazn 2 HD (Backup)",
-    "DE | Sky Sport News HD",
     "DE | Sky Sport Bundesliga HD",
     "DE | Sky Sport Bundesliga HD (Backup)",
     "DE | Sky Sport Bundesliga 1 HD",
@@ -764,13 +758,11 @@
     "DE | Sky Sport Austria 7 HD",
     "DE | Sky Sport Austria 7 HD (Backup)",
     "DE | Sky Sport Austria 8 HD (Backup)",
-    "DE | Sky Sport Premier League HD",
     "DE | Sky Sport Premier League HD (Backup)",
     "DE | Sky Sport Top Event HD",
     "DE | Sky Sport Top Event HD (Backup)",
     "DE | Sky Sport Golf HD",
     "DE | Sky Sport Golf HD (Backup)",
-    "DE | Sky Sport Mix HD",
     "DE | Sky Sport Mix HD (Backup)",
     "DE | Sky Sport Tennis HD (Backup)",
     "DE | Sky Sport F1 HD",
@@ -931,13 +923,10 @@
     "UK | Sky Cinema Hits",
     "UK | TNT Sport 1 HD",
     "UK | TNT Sport 2 HD",
-    "UK | Sky Sports Premier League HD",
     "UK | TNT Sport 3 HD",
-    "UK | Sky Sports Football HD",
     "UK | Sky Sports Mix HD",
     "UK | Sky Sports Main Event HD",
     "UK | Sky Sports Golf HD",
-    "UK | Sky Sports News HD",
     "UK | Sky Sports F1 HD",
     "UK | Sky Sports Racing HD",
     "UK | Sky Sports Plus HD",
@@ -1189,8 +1178,6 @@
     "PL | Discovery Science HD",
     "PL | Discovery Historia",
     "PL | Da Vinci HD",
-    "PL | Eleven Sports 1 4K",
-    "PL | Eleven Sports 1 HD",
     "PL | Eleven Sports 2 HD",
     "PL | Eleven Sports 3 HD",
     "PL | Eleven Sports 4 HD",
@@ -1337,42 +1324,44 @@
     "ТРК Евразия Орск",
     "Экспресс Пенза",
     "Дон 24 Ростов-на-Дону",
-    "Тивиком Улан-Удэ",
     "Культ Медиа Астрахань",
     "Наш дом [ Пенза ]",
     "Детское Кино SD",
-    "JimJam",
-    "Kids",
-    "Liberty Disney",
     "Dreamworks 4K",
-    "Пиксар FHD",
     "Liberty Сказки",
-    "Disney",
-    "Весёлая Карусель",
-    "ТВ XXI",
+    "Anime",
+    "Киноман",
     "AMC",
+    "Shot TV",
     "Кино UHD",
+    "Мосфильм. Золотая коллекция",
+    "Action",
+    "Comedy",
+    "Criminal",
+    "Fantastic",
+    "Premiere 1",
+    "Romantic",
+    "СССР",
     "Relax 4K",
-    "Marvel",
-    "Netflix 4K",
-    "South Park",
     "Аванпост 4K",
-    "Короткометражный",
+    "Куб 4K",
     "Мюзикл 4K",
     "Семейный 4K",
     "Союз 4K",
     "Триллеры 4K",
     "Ужасы 4K",
     "Flip UHD",
-    "USSR Фантастика",
-    "Боевик Classic",
-    "Комедия Classic",
-    "Психология",
-    "Наша Сибирь",
+    "PG VHS HD",
+    "Adventure",
+    "VHS",
+    "Боевик",
+    "Военные",
+    "Ужасы VHS",
+    "Channel HD",
+    "Insight UHD",
     "Love Nature",
     "TravelXP 4K",
     "Горящий камин",
-    "Кухня",
     "Fashion & LifeStyle",
     "Беларусь 1",
     "Беларусь 2",
@@ -1382,50 +1371,20 @@
     "Варяг",
     "НТВ Беларусь",
     "Первый канал Европа",
-    "OstWest",
-    "Афонтово",
-    "Курай ТВ (Уфа)",
+    "РТР-Планета",
     "ТВ 7 (Абакан)",
-    "ТВК",
-    "ТелеДом (Санкт-Петербург)",
-    "ТЕО ТВ (Москва)",
+    "Fresh Pop Hits",
     "Play-X Lofi Dreams",
-    "BOX Music 4K",
     "Europa Plus Light",
     "Song TV",
-    "Play-X Vintage Songs",
-    "Восток ТВ",
+    "Fresh Retro",
     "KN Music TV",
-    "Прайм Спорт",
-    "Eleven Sports 1",
-    "Prokop Sport Online 1",
-    "Prokop Sport Online 10",
-    "Prokop Sport Online 11",
-    "Prokop Sport Online 12",
-    "Prokop Sport Online 2",
-    "Prokop Sport Online 3",
-    "Prokop Sport Online 4",
-    "Prokop Sport Online 5",
-    "Prokop Sport Online 6",
-    "Prokop Sport Online 7",
-    "Prokop Sport Online 8",
-    "Prokop Sport Online 9",
-    "Q Sport Kyrgyzstan",
-    "Viaplay Sports",
+    "V Sport Motor",
+    "Arena Sport",
     "BOX SR Sport 4K HDR",
-    "Q Arena",
     "Qazsport",
-    "Setanta Qazaqstan",
-    "Sky Sport Mix",
-    "Sky Sport News",
-    "Setanta Sports+",
-    "Sky Sports Football",
-    "Sky Sports Premier League",
-    "Русский Экстрим",
-    "Комедийные сериалы",
-    "Однажды в России",
-    "Сериалы Турции",
-    "Уральские пельмени",
+    "Сериалы",
+    "Series",
     "Viasat Kino World",
     "Comedy Central",
     "Kinojam 1",
@@ -1537,7 +1496,6 @@
     "Dubai Sports 3",
     "Dubai Zaman",
     "Insport HD",
-    "Eleven Sports 1 HD [PL]",
     "Eleven Sports 2 HD [PL]",
     "Eleven Sports 3 HD [PL]",
     "Eleven Sports 4 HD [PL]",
@@ -1558,9 +1516,7 @@
     "Dazn 1 Bar HD",
     "Dazn 2 Bar HD",
     "Sky Sports F1 UHD [UK]",
-    "SKY SPORTS PREMIER LEAGUE UK",
     "Sky Sports Arena",
-    "Sky Sports Football [UK]",
     "Sky Sports Main Event [UK]",
     "Sky Sport F1 [DE]",
     "AMAZON PRIME VIDEO 1 HD",
@@ -1681,7 +1637,6 @@
     "Perviy Informationniy HD (1080p)",
     "Qonaev Media",
     "RTN (United States)",
-    "Sport (Kyrgyzstan) (480p) [Not 24/7]",
     "TDK 42 (720p)",
     "TNT International SD (480p)",
     "TSV (1080p)",
@@ -1698,6 +1653,7 @@
     "Aqtobe (576p)",
     "Astana TV (576p)",
     "Atyray (720p)",
+    "Balapan International (1080p)",
     "Ertis (1080p) [Not 24/7]",
     "Jambyl (360p) [Not 24/7]",
     "Kokshe (720p) [Not 24/7]",
@@ -1731,7 +1687,6 @@
     "Obozrevatel TV",
     "One Planet (1080p)",
     "Pershiy XTV Media (576p)",
-    "PLUSPLUS",
     "PravdaTUT (720p)",
     "Prokino (360p)",
     "PTV (Ukraine) (720p)",
@@ -1758,8 +1713,6 @@
     "TUSO (720p)",
     "TV7+",
     "TV-4 (720p) [Geo-blocked]",
-    "Tvoye Kino Hit",
-    "U Travel",
     "UPL.TV",
     "Viasat Explore (Ukraine) (576p)",
     "Z (1080p)",
@@ -1818,7 +1771,6 @@
     "Addis TV (720p)",
     "Adnkronos (720p)",
     "Adria Music Television",
-    "Adult Swim Channel 5 (1080p) [Geo-blocked]",
     "AE Radio TV (720p) [Not 24/7]",
     "Aeolos TV (1080p)",
     "Afaq TV",
@@ -1843,20 +1795,21 @@
     "Al Jazeera Documentary (1080p) [Geo-blocked]",
     "Al Maghribia (1080p)",
     "Al Mashhad (1080p)",
+    "Al Masirah (720p) [Not 24/7]",
     "Al Masriyah (1080p)",
     "Al Resalah (1080p) [Geo-blocked]",
     "Al Sharqiya (1080p)",
     "Al-Jawadain TV (1080p) [Not 24/7]",
-    "Al-Mahdi TV (1080p)",
+    "Al-Manar (576p) [Not 24/7]",
     "Al-Naeem TV",
     "Al-Rafidain TV (720p) [Not 24/7]",
     "Alabama Weather Network (720p)",
-    "Alba Carolina TV (1080p)",
     "Alcance TV (Venezuela) (720p)",
     "Alegria TV (720p)",
     "Alerth Alnabawi Channel (576p)",
     "Alfa & Omega Vision (480p) [Not 24/7]",
     "Alfa Sport (1080p) [Not 24/7]",
+    "Alma TV (576p)",
     "Alpha Channel (720p)",
     "Alpo TV",
     "Alsat [Geo-blocked]",
@@ -1872,7 +1825,6 @@
     "Amazonia TV",
     "AMC Latin America (1080p)",
     "American Crime Channel (720p)",
-    "AMGA TV (720p) [Not 24/7]",
     "AMusic Channel (720p)",
     "Anand Wari TV (576p)",
     "Ananda TV (720p)",
@@ -1892,6 +1844,7 @@
     "Antares Television",
     "Antena 1 (Peru) (1080p)",
     "Antena HD",
+    "AntenaSport",
     "Antenna Sicilia (720p)",
     "Antenna Tre (480p) [Geo-blocked]",
     "Antenne A",
@@ -1931,6 +1884,7 @@
     "Asianet News (1080p)",
     "Astha TV (1080p)",
     "Atabal TV (1080p) [Not 24/7]",
+    "Atacama Noticias (720p) [Not 24/7]",
     "Atacama TV",
     "Atambua TV (720p)",
     "ATL 26",
@@ -1948,6 +1902,7 @@
     "aurLife HD (614p)",
     "AuroraTV (720p)",
     "Ausbiz TV (720p) [Not 24/7]",
+    "AVA Media (1080p)",
     "Aviation TV (480p)",
     "Aviva TV (288p) [Not 24/7]",
     "Avivamiento TV (1080p) [Not 24/7]",
@@ -1972,7 +1927,8 @@
     "Baden TV (1080p) [Not 24/7]",
     "Bahar TV (720p) [Not 24/7]",
     "Bailen TV (720p) [Not 24/7]",
-    "Balchi TV (1080p)",
+    "Balaton TV (432p)",
+    "BAMOS TV (1080p) [Not 24/7]",
     "Band (720p)",
     "Band RS (720p)",
     "Band Sports (1080p)",
@@ -2063,8 +2019,8 @@
     "Boishakhi TV",
     "Bolivia Punto TV (1080p)",
     "Bonaire.tv (1080p)",
-    "Boom TV (1080p)",
     "Boss Brothers TV (1080p)",
+    "Bounce (720p)",
     "Bounce XL (1080p)",
     "BPTV (360p)",
     "BR6 TV (720p)",
@@ -2086,7 +2042,6 @@
     "BTL TV (Kenya) (720p) [Not 24/7]",
     "BTM TV (480p) [Not 24/7]",
     "BTV (Hungary) (360p)",
-    "bTV Lady",
     "BTV News (1080p)",
     "BTV Panama (720p) [Not 24/7]",
     "Buin Somos Todos (720p) [Not 24/7]",
@@ -2103,7 +2058,6 @@
     "Caillou",
     "Cajamarca TV (720p)",
     "California Medios TV (720p)",
-    "Can Tho TV 3 (1080p)",
     "Canal 2 (Costa Rica) (720p) [Not 24/7]",
     "Canal 2 de Ushuaia (1080p)",
     "Canal 2 NexTV Rafaela (720p)",
@@ -2112,11 +2066,13 @@
     "Canal 5 (Uruguay) (720p)",
     "Canal 5 Del Pueblo [Not 24/7]",
     "Canal 5 TV Chepes",
+    "Canal 5 TV Max (1080p)",
     "Canal 6 (Costa Rica) (720p)",
     "Canal 6 (Nicaragua) (480p) [Not 24/7]",
     "Canal 6 Panadish (720p)",
     "Canal 6 Viento Recio",
     "Canal 7 Boaco (1080p) [Not 24/7]",
+    "Canal 7 Neuquen (1080p)",
     "Canal 8 San Juan (720p) [Not 24/7]",
     "Canal 9 (1080p)",
     "Canal 9 Cosespu",
@@ -2128,6 +2084,7 @@
     "Canal 10 Mar del Plata",
     "Canal 11 (Guatemala) (1080p)",
     "Canal 12 (576p)",
+    "Canal 13 (Chile) (1080p)",
     "Canal 13 Bajio (720p) [Not 24/7]",
     "Canal 13 Campeche (720p) [Not 24/7]",
     "Canal 13 Chiapas (720p) [Not 24/7]",
@@ -2144,7 +2101,6 @@
     "Canal 15 El Zamorano [Not 24/7]",
     "Canal 15 Teleor (720p)",
     "Canal 21 Huancayo (720p)",
-    "Canal 25 Jundiai (404p) [Not 24/7]",
     "Canal 25 TV Barbastro (1080p)",
     "Canal 27 (1080p)",
     "Canal 28 (720p) [Not 24/7]",
@@ -2153,8 +2109,10 @@
     "Canal 51",
     "Canal 56 Quiero TV (720p)",
     "Canal 65 (1080p) [Not 24/7]",
+    "Canal 70 (1080p)",
     "Canal 99 Miramar",
     "Canal 2000 (720p) [Not 24/7]",
+    "Canal C del Zulia (1080p)",
     "Canal Cvision (720p) [Not 24/7]",
     "Canal do Criador (1080p)",
     "Canal do Inter (720p) [Not 24/7]",
@@ -2199,6 +2157,7 @@
     "Capital 21 (1080p) [Not 24/7]",
     "Capital City Connection Montgomery (1080p) [Not 24/7]",
     "Car City Adventures (720p)",
+    "Caracol HD2 (1080p)",
     "Caracola TV",
     "Caribbean Hot 7 TV (720p)",
     "Carinosa TV (720p) [Not 24/7]",
@@ -2209,14 +2168,12 @@
     "Cartoon Network (Japan) HD",
     "Cartoonito Latin America (1080p)",
     "Casa Italia 53 (720p)",
-    "CAtv (1080p) [Not 24/7]",
     "Caught-Up TV (480p) [Not 24/7]",
     "CBBC (720p) [Geo-blocked]",
     "CBC Sport [Geo-blocked]",
     "CBC Television CBAT-DT (720p) [Geo-blocked]",
     "CBeebies (Poland) (576p)",
     "CBeebies (United Kingdom) (720p) [Geo-blocked]",
-    "CBeebies Asia Vietnam (720p)",
     "CBS News Bay Area (720p)",
     "CBS News Boston (720p)",
     "CBS News Chicago (720p)",
@@ -2236,12 +2193,12 @@
     "CDN Deportes (720p)",
     "CDNN 23 (1080p) [Not 24/7]",
     "Celebes TV [Not 24/7]",
+    "Celebrity Scene TV (720p)",
     "Celestial Movies (576i)",
     "CETV-1 (576p)",
     "CETV-2 (576p)",
     "CETV-3",
     "Chabiba TV (360p) [Not 24/7]",
-    "Champion TV",
     "Channel 5 (Singapore) (720p)",
     "Channel 5 (Thailand) (1080p)",
     "Channel 7 (Thailand) (1080p)",
@@ -2266,7 +2223,9 @@
     "CHCO-TV (720p) [Geo-blocked]",
     "Cheksiz TV",
     "ChileVision (1080p)",
+    "Chiloe Red 25 (720p)",
     "China Weather Channel (576p) [Not 24/7]",
+    "Chithiram (576p)",
     "Cholusat Sur 36 (214p) [Not 24/7]",
     "Chuzhou News Channel (1080p)",
     "Chuzhou Public Channel (400p)",
@@ -2310,12 +2269,12 @@
     "CND Film Discovery Channel (576p)",
     "CND Film Middle School Channel",
     "Cnews Bharat (720p)",
-    "CNM Noticias (720p)",
     "CNM TV (720p) [Not 24/7]",
     "CNN Brasil (1080p)",
     "CNN Headlines (1080p) [Geo-blocked]",
     "CNN Originals (1080p)",
     "CNNj (1080p)",
+    "Codigo TV (1080p) [Not 24/7]",
     "Collier TV (720p)",
     "Combate (720p)",
     "Community 12TV (720p)",
@@ -2352,6 +2311,7 @@
     "CTB Perth Movies Channel (720p)",
     "CTi Variety (720p)",
     "CTS News [Geo-blocked]",
+    "CTT Canal 49 (1080p) [Not 24/7]",
     "CTV 2 Atlantic (720p)",
     "CTV8 HD",
     "CTV (Bolivia) (1080p)",
@@ -2381,7 +2341,6 @@
     "DD Bharati (720p)",
     "DD Girnar (576p)",
     "DD Kashir (576p)",
-    "DD Urdu (720p)",
     "DeA Kids",
     "Deal or No Deal (1080p)",
     "Deep House District (1080p)",
@@ -2428,8 +2387,8 @@
     "Dodoma TV (360p) [Not 24/7]",
     "Dong Nai TV 3 (720p)",
     "Dong Thap TV (720p)",
-    "Donna TV (480p)",
     "Dounia TV",
+    "DR1 (1080p) [Geo-blocked]",
     "DR2 (1080p) [Geo-blocked]",
     "Dr G Medical Examiner (720p)",
     "Dr Pal TV (720p)",
@@ -2440,7 +2399,6 @@
     "DRTV International",
     "DSTV (Hungary) (720p)",
     "DTV-8 [Geo-blocked]",
-    "dTVi",
     "Dubai TV International (1080p)",
     "Duende Tv (720p) [Not 24/7]",
     "Dunamis TV (576p) [Not 24/7]",
@@ -2456,7 +2414,6 @@
     "EBC News (1080p) [Not 24/7]",
     "EBN Television WIDP (1080p)",
     "EBN TV (720p) [Not 24/7]",
-    "EbS (1080p)",
     "EBS Musika (720p)",
     "EbS+ (1080p)",
     "Ecclesia TV (Ivory Coast)",
@@ -2468,7 +2425,6 @@
     "Ekhon TV (1080p)",
     "EKids (576p)",
     "El 15 TV (720p) [Not 24/7]",
-    "El 33 (1080p) [Geo-blocked]",
     "El Radar (720p)",
     "El Rey",
     "El Siete (1080p)",
@@ -2492,9 +2448,10 @@
     "Enlace Juvenil (720p)",
     "Entella TV (720p) [Not 24/7]",
     "Enterr 10 Bangla (720p)",
-    "Entuno TV (1080p) [Not 24/7]",
     "EPlanet TV",
     "EQUtv (576p)",
+    "ERT Cosmos Cyprus (1080p)",
+    "Esaie 45 Tele",
     "Escambia County TV (720p)",
     "Eska Rock TV (1080p)",
     "Eska TV (1080p)",
@@ -2504,10 +2461,10 @@
     "ESPN 3 Latin America (1080p)",
     "ESPN 4 Latin America (1080p)",
     "ESPN 7 Latin America (1080p)",
+    "ESPN (United States) (432p)",
     "ESPN Deportes HD (720p)",
     "ESPN Premium HD",
     "Espoir TV (720p)",
-    "Esport3 (1080p) [Geo-blocked]",
     "Este Canal TV (576p)",
     "Estrella Games (1080p)",
     "ET Now (720p) [Geo-blocked]",
@@ -2529,7 +2486,6 @@
     "EXC TV (720p) [Not 24/7]",
     "Exodus TV (720p)",
     "Exploits TV",
-    "Exploris (576i)",
     "Expo Channel (360p)",
     "Expresion TV (1080p)",
     "Express Entertainment (1080p)",
@@ -2538,14 +2494,12 @@
     "Fajer TV 1 (1080p)",
     "Famatv (1080p) [Not 24/7]",
     "Faraja Television (1080p) [Not 24/7]",
-    "Faros TV2 (480p) [Geo-blocked]",
     "Farra Play (576p)",
     "Fashion Finds (720p)",
     "FashionTV (Brazil) (720p)",
     "FashionTV (India) (576p)",
     "FashionTV Europe (1080p)",
     "FashionTV Secrets (1080p)",
-    "FB TV (720p)",
     "FC Public Media (1080p)",
     "FCTV (1080p)",
     "Fe Viviente (480p)",
@@ -2569,6 +2523,7 @@
     "Flex Studio Radio TV [Not 24/7]",
     "FMH Kids (720p)",
     "FMH Movies (1080p)",
+    "FMTV [Not 24/7]",
     "Fokus TV",
     "Folk TV (1080p) [Not 24/7]",
     "Folklore TV (720p)",
@@ -2584,7 +2539,6 @@
     "Francophonie24 (1080p)",
     "Frecuencia Amazonica",
     "Freebie TV (720p) [Not 24/7]",
-    "Freeform (720p)",
     "Frequence Novelas (1080p)",
     "Frikanalen (720p)",
     "FTV (Taiwan) (720p) [Not 24/7]",
@@ -2598,10 +2552,12 @@
     "FX (United States) (720p)",
     "FXX (1080p)",
     "G10TV (1080p)",
+    "Galactica TV",
     "Galaxy Premium (720p)",
     "Galaxy TV (Uganda) (720p) [Not 24/7]",
     "Galveston County TV (720p) [Not 24/7]",
     "GAMTV.cr (720p)",
+    "Garabito TV (720p)",
     "Gardenias TV (720p) [Not 24/7]",
     "Garshom TV (360p) [Not 24/7]",
     "Garuda TV (1080p)",
@@ -2648,7 +2604,6 @@
     "Good TV (South Korea) (1080p)",
     "GoTraveler (1080p) [Geo-blocked]",
     "Gran TV (720p)",
-    "Grande TV",
     "Great Commission TV",
     "GREAT! movies (1080p)",
     "GREAT! romance (1080p)",
@@ -2661,12 +2616,14 @@
     "GTV (Indonesia) HD (1080p)",
     "Guangdong Satellite TV",
     "Guangxi Variety & Travel Channel",
+    "Guaymate TV (720p) [Not 24/7]",
     "Gugudde TV (480p)",
     "Guide Love TV (720p)",
     "Guinee TV1 (1080p)",
     "Guizhou TV (576p)",
     "Ha Tinh TV (720p)",
     "Hakka TV",
+    "Hala London (1080p)",
     "Hallmark Movies & More (1080p)",
     "Hamaika Telebista (1080p)",
     "Hamburg 1 (1080p)",
@@ -2719,7 +2676,6 @@
     "History TV18 HD (1080p) [Geo-blocked]",
     "Hits 360 TV (720p) [Not 24/7]",
     "HKTV (1080p) [Geo-blocked]",
-    "HLAJ-DTV (352p) [Not 24/7]",
     "HLAQ-DTV (1080p) [Not 24/7]",
     "HLAW-DTV (360p) [Not 24/7]",
     "HLC TV (480p) [Not 24/7]",
@@ -2727,9 +2683,9 @@
     "HLCX-DTV (450p)",
     "HLDE-DTV (540p)",
     "HLDG-DTV (1080p) [Not 24/7]",
-    "HLKJ-DTV",
     "HLKU-DTV (360p) [Not 24/7]",
     "HLQS-DTV (540p) [Not 24/7]",
+    "Hluttaw S & D",
     "HMTV (Nigeria) (720p)",
     "HNN 24x7 (576p)",
     "HodHod Farsi TV (1080p)",
@@ -2739,9 +2695,12 @@
     "HomePlus",
     "Hong Kong International Business Channel (1080p) [Geo-blocked]",
     "Hope4Life TV (720p)",
+    "Hope Channel Africa (1080p)",
     "Hope Channel Australia (1080p)",
     "Hope Channel German (1080p)",
     "Hope Channel Ghana (480p)",
+    "Hope Channel Inter-America (1080p)",
+    "Hope Channel Inter-America English (1080p)",
     "HOY Infotainment (1080p) [Geo-blocked]",
     "HOY TV (1080p) [Geo-blocked]",
     "HRT 1 (720p)",
@@ -2772,6 +2731,7 @@
     "ILTV (720p)",
     "Imai TV (576i)",
     "Iman TV (480p)",
+    "Imas TV Ciudad Real (1080p) [Not 24/7]",
     "Impact TV (Burkina Faso)",
     "Indigenous Television (720p)",
     "Indigenous TV (720p)",
@@ -2867,6 +2827,7 @@
     "Kanal12 Spremberg TV (404p) [Not 24/7]",
     "Kanal A",
     "Kanal D2 (1080i)",
+    "KandelaTV (480p)",
     "Kantipur Max [Geo-blocked]",
     "Kantipur TV",
     "Kass TV (720p) [Not 24/7]",
@@ -2874,6 +2835,7 @@
     "Kay2 HD (1080p)",
     "KBC News (1080p)",
     "KBEV (1080p)",
+    "KBP Times (1080p)",
     "KBRI-8 (720p)",
     "KCAT (1080p)",
     "KCM",
@@ -2910,8 +2872,6 @@
     "La 1 (1080p)",
     "La 1 Canarias (720p) [Geo-blocked]",
     "La 1 Catalunya (720p) [Geo-blocked]",
-    "La 2 (720p)",
-    "La 2 Canarias (720p)",
     "La 2 Catalunya (720p)",
     "La5 (1080p) [Geo-blocked]",
     "LA7d (720p)",
@@ -2935,6 +2895,7 @@
     "Las Estrellas Latin America (1080p)",
     "Latina Podcast (720p)",
     "LATV (1080p) [Geo-blocked]",
+    "Laura Dave Media TV (720p)",
     "LaXitosa Panama (360p) [Not 24/7]",
     "LBFD RTV (1080p)",
     "LCN [Geo-blocked]",
@@ -2959,6 +2920,7 @@
     "Littleton 8 TV (1080p)",
     "Littoral FM TV (720p)",
     "Living Faith TV (540p)",
+    "Lixdof TV (720p)",
     "LLBN His Light (720p)",
     "LLBN TV Arabic (480p)",
     "LLBN TV Chinese (480p)",
@@ -3025,9 +2987,9 @@
     "Match4 (1080p)",
     "Matrix TV Yogyakarta (720p)",
     "MAX4 (1080p)",
+    "Max One",
     "Maxima TV",
     "Maya Channel",
-    "Maya TV",
     "MBC (1080p)",
     "MBC Brasil TV",
     "MBC Drama (South Korea) (480p) [Geo-blocked]",
@@ -3042,6 +3004,7 @@
     "MCPSS TV (720p)",
     "MDTV (1080p)",
     "ME24 Tamil (720p)",
+    "Media Vision Live TV (576p)",
     "MediterraniaTV (1080p)",
     "Meer TV (720p) [Not 24/7]",
     "Mega 2 (1080p)",
@@ -3059,7 +3022,6 @@
     "MGI TV (720p) [Geo-blocked]",
     "Mi Musica Hits (720p)",
     "Mi Musica Romantica (1080p)",
-    "Miavision TV (1080p) [Not 24/7]",
     "Mikuba TV (480p) [Not 24/7]",
     "MiMi TV (720p)",
     "MINFAV TV",
@@ -3089,6 +3051,7 @@
     "Monumental TV (1080p)",
     "Morazan TV (720p)",
     "More Grace TV (410p) [Not 24/7]",
+    "Morning Cloud TV (720p)",
     "Moselle TV (720p) [Not 24/7]",
     "Motorvision (1080i)",
     "MovieSphere Gold WFXT (1080p)",
@@ -3096,6 +3059,7 @@
     "Movistar Plus (576p)",
     "MRT 2 [Geo-blocked]",
     "MRT Sobraniski kanal [Geo-blocked]",
+    "MRTV",
     "MS NOW (432p)",
     "MSJ TV (1080p)",
     "MSTV (1080p)",
@@ -3146,7 +3110,6 @@
     "Nablus TV (720p) [Not 24/7]",
     "Nachrichten 360 (1080p) [Geo-blocked]",
     "Nacional Tv Peru (720p)",
-    "NACTV",
     "NAN TV (720p)",
     "Nanchang News & Generalist Channel",
     "Nande Portetepe TV",
@@ -3160,6 +3123,7 @@
     "National Geographic (Poland) (576i)",
     "National Geographic Wild (Poland) (576i)",
     "National Geographic Wild (Romania)",
+    "Navarrete Television (1080p) [Not 24/7]",
     "NBC 1 [Not 24/7]",
     "NBC TV (1080p) [Not 24/7]",
     "NCM Educational & Kids Channel",
@@ -3226,7 +3190,6 @@
     "Nour El Shabeb (720p)",
     "Nour Mariam (576p)",
     "Nova (Serbia) (1080p)",
-    "Nova News",
     "Nova TV (1080p)",
     "Novela Channel (720p) [Not 24/7]",
     "Now 90s00s (1080p)",
@@ -3236,7 +3199,6 @@
     "NPO 2 HD (720p) [Geo-blocked]",
     "NPO 3 HD (720p) [Geo-blocked]",
     "NPY (1080p)",
-    "NRG 91 (720p) [Not 24/7]",
     "NRJ Hits",
     "NRK2 (1080i) [Geo-blocked]",
     "NRK3 (1080i) [Geo-blocked]",
@@ -3249,6 +3211,7 @@
     "NTA International (576p) [Not 24/7]",
     "NTN (Italy) (720p)",
     "NTV (Bangladesh) (720p)",
+    "NTV (Cambodia)",
     "Nuestra Imagen TV (720p)",
     "Nuevo Tiempo (720p) [Not 24/7]",
     "NW Economie (576p)",
@@ -3279,7 +3242,6 @@
     "Omroep Hulst (720p) [Not 24/7]",
     "Omroep Meierijstad (480p)",
     "Omroep Ons West Brabant (480p)",
-    "ON Golf (1080p)",
     "ON News HD (576p)",
     "Ondambiental TV (360p)",
     "One 31 (720p)",
@@ -3300,6 +3262,7 @@
     "OTV (Ghana) (720p)",
     "Overcomers TV (720p)",
     "Overtime (1080p)",
+    "Oviedo TV",
     "Oxigeno TV (360p) [Not 24/7]",
     "Ozono TV (720p)",
     "P3tv (720p) [Not 24/7]",
@@ -3375,7 +3338,6 @@
     "Popstar! TV (1080p) [Not 24/7]",
     "Popu TV (1080p)",
     "Power TV (Poland)",
-    "Powran Media (720p) [Not 24/7]",
     "Pratham News (576p)",
     "Prattel TV (720p)",
     "Premier Sports 2 (1080p)",
@@ -3450,6 +3412,7 @@
     "Radio Maria TV (1080p)",
     "Radio Mega TV Amazonia (720p)",
     "Radio Nuble (720p)",
+    "Radio Pudahuel (720p)",
     "Radio RAM (1080p)",
     "Radio Rocafuerte TV (1080p)",
     "Radio Romania Antena Satelor (720p) [Not 24/7]",
@@ -3467,6 +3430,7 @@
     "Radio Television Shilo (720p) [Not 24/7]",
     "Radio Turrialba TV Sports (720p) [Not 24/7]",
     "Radio TV El Arca del Pacto (1080p)",
+    "Radio TV Mega (720p)",
     "Radio Via Libre (720p)",
     "Radio Vision de Dios Stereo (720p) [Not 24/7]",
     "Radio Weser TV Bremen (576p)",
@@ -3517,7 +3481,6 @@
     "Retro Cartoon (720p)",
     "Retrox TV (720p) [Not 24/7]",
     "Reuters TV (1080p)",
-    "Rev and Roll (720p)",
     "Revry News (720p) [Not 24/7]",
     "Rewind TV (1080p)",
     "RFD-TV",
@@ -3530,6 +3493,7 @@
     "Riku TV (1080p)",
     "Rinjani TV",
     "Ritmu TV",
+    "RL PRO TV (480p)",
     "RLW TV (576p) [Not 24/7]",
     "Rock Antenne [Not 24/7]",
     "Rock TV (North Macedonia) (1080p) [Not 24/7]",
@@ -3556,8 +3520,9 @@
     "RTM+ (720p) [Not 24/7]",
     "RTNC 3",
     "RTNC (1080p)",
+    "RTP 1 (720p) [Not 24/7]",
     "RTP 2 (720p) [Not 24/7]",
-    "RTP Memoria (504p) [Not 24/7]",
+    "RTP Africa (504p) [Not 24/7]",
     "RTS 1 (Serbia) (720p) [Not 24/7]",
     "RTS Info (1080p)",
     "RTSH 1 (1080p)",
@@ -3607,6 +3572,7 @@
     "San Marino RTV (720p)",
     "San Marino RTV Sport (720p)",
     "San Pedro TV (1080p) [Not 24/7]",
+    "Sangkem TV",
     "Santa Cecilia TV (1080p)",
     "Santa Fe Canal (1080p)",
     "Saraounia TV",
@@ -3626,7 +3592,7 @@
     "Selaparang TV (720p) [Not 24/7]",
     "Semarang TV (720p)",
     "Senal U",
-    "Sensacion Costa (1080p)",
+    "Senales TV",
     "Sepehr TV (720p)",
     "Seraphim TV [Not 24/7]",
     "Sercano TV (720p) [Not 24/7]",
@@ -3713,11 +3679,11 @@
     "Sony Aath (1080p)",
     "Sony Canal Novelas",
     "Sony Movies (Brazil) (720p)",
-    "Sony One Blacklist (1080p)",
     "Sooriyan TV (1080p)",
     "SOS Docteur TV (480p) [Not 24/7]",
     "Soundcity TV",
     "Space Science Now (1080p) [Geo-blocked]",
+    "Spacetoon Turkey (720p) [Not 24/7]",
     "Speedline TV",
     "Sport 1 (Slovakia)",
     "Sport 2 (Slovakia)",
@@ -3773,7 +3739,6 @@
     "SuperTennis (1080p)",
     "Surau TV",
     "Suria [Geo-blocked]",
-    "Suriyan TV (576p)",
     "Survivor (1080p)",
     "Sutel TV [Geo-blocked]",
     "SVG TV (576p) [Geo-blocked]",
@@ -3806,7 +3771,6 @@
     "TDM Sports (720p)",
     "TDM-Macau Satellite (720p)",
     "TDV TV (240p)",
-    "Tea TV (720p)",
     "TechStorm (720p) [Geo-blocked]",
     "TeenNick (Poland) (576i)",
     "TeenNick (United States) (432p)",
@@ -3827,22 +3791,25 @@
     "Tele Saltillo",
     "Tele UV [Not 24/7]",
     "Telearuba (1080p) [Not 24/7]",
-    "TeleBendicion (720p) [Not 24/7]",
     "TeleBilbao (384p)",
     "Telebocono (720p) [Not 24/7]",
+    "Telebolivar (720p)",
     "Telecanal (720p)",
     "TeleCauquenes (720p)",
+    "Telecentro (Venezuela) (480p) [Not 24/7]",
     "Telecinco (240p)",
     "Telecine Cult",
     "Telecine Fun",
     "Telecine Premium",
     "Telecine Touch",
+    "Telecosta (720p)",
     "TeleDanli (720p) [Not 24/7]",
     "Teledeporte (720p) [Geo-blocked]",
     "Telefe Rosario (720p) [Geo-blocked]",
     "Telefe Tucuman (1080p)",
     "TeleGohelle",
     "Telegranda (720p) [Not 24/7]",
+    "Teleguarico (1280p)",
     "Telehit Musica",
     "Telejato (720p)",
     "Telekriti (720p) [Not 24/7]",
@@ -3871,6 +3838,7 @@
     "Televallo (576p)",
     "TeleVenezia (576p)",
     "Televiaducto Canal 14 (720p) [Not 24/7]",
+    "Televisao Academica (576i)",
     "Television Comayagua Canal 40 (720p) [Not 24/7]",
     "Television de San Vicente (1080p)",
     "Television Tarapoto (1080p)",
@@ -3910,6 +3878,7 @@
     "TJK TV 2 (1080p) [Not 24/7]",
     "Tlaxcala TV (360p) [Not 24/7]",
     "TLC (Germany) (576p)",
+    "TLC Arabia (1080p)",
     "TM1 TV (360p) [Not 24/7]",
     "TMT (1080p)",
     "TNE (720p) [Not 24/7]",
@@ -3934,6 +3903,7 @@
     "Totovision",
     "Town TV",
     "TR24 Television (720p)",
+    "Traditional TV (1080p)",
     "Trailers UK (1080p)",
     "TransMedia (720p)",
     "Transmedia Television Morelia (614p) [Geo-blocked]",
@@ -3951,10 +3921,10 @@
     "Tropical Moon Eventos TV (720p)",
     "Tropical Moon Urban TV [Not 24/7]",
     "Tropicalia 93.9 FM",
+    "TRT 1 (1440p)",
     "TRT 2 (1440p) [Geo-blocked]",
     "TRT (Venezuela) (410p) [Not 24/7]",
     "TRT Belgesel (720p)",
-    "TRT Genc (1440p) [Geo-blocked]",
     "TRT Spor (1440p) [Geo-blocked]",
     "TRT Spor Yildiz (1440p) [Geo-blocked]",
     "True Crime Now (1080p)",
@@ -3991,6 +3961,7 @@
     "TV A Folha (720p)",
     "TV Andes (720p) [Not 24/7]",
     "TV Aparecida (720p)",
+    "TV Arapuan (720p)",
     "TV Arberia 3 Femije (720p)",
     "TV Arberia 4 Muzike (720p)",
     "TV Arberia Retro Hits (720p)",
@@ -4006,7 +3977,6 @@
     "TV Camara 2 (1080p) [Not 24/7]",
     "TV Camara Salvador (288p) [Not 24/7]",
     "TV Canindeyu (1080p)",
-    "TV Centro 27.2 HD (720p)",
     "TV Cidade de Petropolis (1080p) [Not 24/7]",
     "TV Cuatro 4.1 (1080p)",
     "TV Cuatro 4.2 (1080p)",
@@ -4046,7 +4016,6 @@
     "TV Mackenzie (480p)",
     "TV Maldives",
     "TV Maria (720p) [Not 24/7]",
-    "TV Mu (720p) [Not 24/7]",
     "TV Myjava (540p)",
     "TV Natal (1080p)",
     "TV NOVA 12 (576p) [Not 24/7]",
@@ -4073,6 +4042,7 @@
     "TV Severka (576p) [Not 24/7]",
     "TV Shenja [Geo-blocked]",
     "TV Show Fortaleza (720p)",
+    "TV Show Oruro (720p)",
     "TV Shumen",
     "TV Sim Cachoeiro (720p)",
     "TV Sim Sao Mateus (720p)",
@@ -4117,7 +4087,9 @@
     "TVCG 2 (1080p) [Geo-blocked]",
     "TVCG 3 (1080p) [Geo-blocked]",
     "TVcom (1080p)",
+    "TVE Bahia (1080p)",
     "TVE Internacional Asia-Oceania (576p) [Geo-blocked]",
+    "TVE RS (1080p)",
     "TVGE",
     "TVKU (720p)",
     "TVL (720p) [Not 24/7]",
@@ -4152,7 +4124,6 @@
     "TVS Film Noir Network (720p)",
     "TVS Pinball Network (480p)",
     "TVSA Public Channel (720p)",
-    "TVSat (576p) [Not 24/7]",
     "TVSN (1080p)",
     "TVSN Beauty (1080p)",
     "TVT (Poland) (720p)",
@@ -4193,6 +4164,7 @@
     "Uppera Balkan (720p) [Geo-blocked]",
     "Urban Docs (720p)",
     "Urban Kids (720p)",
+    "Urbano TV (720p)",
     "Urejesho TV Africa (360p) [Not 24/7]",
     "USA Network (720p)",
     "USA TODAY (1080p)",
@@ -4205,6 +4177,7 @@
     "Vallenato Internacional (720p) [Not 24/7]",
     "Vantage Classic (720p)",
     "Vantage Dance (720p)",
+    "Varzesh TV (1082p)",
     "VCAT (480p)",
     "VCV (720p) [Not 24/7]",
     "Vedia (1080p)",
@@ -4312,6 +4285,7 @@
     "Xinjiang TV 8",
     "XON (480p) [Not 24/7]",
     "Xplore TV (1080p)",
+    "XPTV1 (720p)",
     "XTOTV (720p)",
     "Xuzhou Economic Life Channel (1080p)",
     "Yanbian Satellite TV (576p)",
@@ -4331,6 +4305,7 @@
     "Zaracay TV (1080p) [Not 24/7]",
     "Zarin TV (1080p)",
     "ZAZ (1080p)",
+    "ZB Cinema (1080p)",
     "Zee Cine Classic (1080p)",
     "Zee Comedy Nation (1080p)",
     "Zee Dil Se (1080p)",
@@ -4341,7 +4316,7 @@
     "Zee TV Asia Pacific (720p)",
     "ZFM Zoetermeer TV (720p)",
     "Zhejiang Satellite TV (1080p)",
-    "Zjarr TV (360p)",
+    "Zindagi TV (576p) [Not 24/7]",
     "Zona Music TV (1080p)",
     "Zona Play TV (720p)",
     "Zoom News (720p)",
@@ -4469,8 +4444,6 @@
     "ERT 1 Ⓖ",
     "ERT 2 Ⓖ",
     "ERT 3 Ⓖ",
-    "ERT Sports 2",
-    "ERT Sports 4",
     "MAK TV",
     "Blue Sky",
     "Mad Ⓨ",
@@ -4491,6 +4464,7 @@
     "Nat Geo",
     "Film+",
     "AMC Ⓖ",
+    "EWTN TV",
     "DikhTv Ⓨ",
     "Parlamenti közvetítés",
     "Parlamenti TAB közvetítés",
@@ -4582,6 +4556,7 @@
     "Medjugorje Tv Puglia",
     "News24 City",
     "Nuova TV Nazionale",
+    "Nuova Tv 1",
     "Nuova Tv 2",
     "Pop Tv",
     "Prima Tv Sicilia",
@@ -4591,7 +4566,6 @@
     "Radio Italia Cina Tv",
     "Radio Roma",
     "Radio Roma Television",
-    "Ran Friul",
     "Roma Tv 82",
     "RTI Calabria",
     "RTR99 Tv",
@@ -4625,7 +4599,6 @@
     "TeleAmbiente",
     "Telecampione",
     "Telecittà Padova",
-    "Telecity Piemonte",
     "Telecity Valle D'Aosta",
     "TeleCostaSmeralda",
     "Teleiblea",
@@ -4678,7 +4651,6 @@
     "KNN TV",
     "TJB TV",
     "JTV TV",
-    "JIBS TV",
     "OBS TV",
     "KBS Korea Ⓨ",
     "All the K-Pop Ⓨ",
@@ -4715,6 +4687,7 @@
     "Wydarzenia 24 (576i) Ⓢ",
     "Zoom TV (576i) Ⓢ",
     "ADtv Ⓢ",
+    "Qatar Television The Holy Quran",
     "Пятый канал Ⓢ",
     "Карусель Ⓢ",
     "Спас Ⓢ",
@@ -5570,7 +5543,7 @@
     {
       "name": "Настоящее время",
       "status": "verified",
-      "source": "jekalich-smtk:100",
+      "source": "denisskashin-index:100",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -5704,14 +5677,14 @@
     {
       "name": "Киносемья HD",
       "status": "verified",
-      "source": "denisskashin-cinema:100",
+      "source": "jekalich-smtk:100",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
     {
       "name": "Кинопремьера HD",
       "status": "verified",
-      "source": "denisskashin-cinema:100",
+      "source": "iptv-org-ru-alternatives:100",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -5725,7 +5698,7 @@
     {
       "name": "Киномикс HD",
       "status": "verified",
-      "source": "denisskashin-cinema:100",
+      "source": "category-movies:100",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -5746,7 +5719,7 @@
     {
       "name": "Киноужас HD",
       "status": "verified",
-      "source": "denisskashin-cinema:100",
+      "source": "iptv-org-ru-alternatives:100",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -5780,10 +5753,29 @@
     },
     {
       "name": "Мир сериала HD",
-      "status": "verified",
-      "source": "denisskashin-tv_series:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-tv_series:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "jekalich-smtk:100",
+          "reason": "connection_reset",
+          "playback_attempts": 3
+        },
+        {
+          "source": "original",
+          "reason": "http_403",
+          "playback_attempts": 1
+        },
+        {
+          "source": "category-series:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Start World HD",
@@ -6339,7 +6331,7 @@
     {
       "name": "Fox HD",
       "status": "verified",
-      "source": "category-sports:100",
+      "source": "denisskashin-cinema:100",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -6352,29 +6344,10 @@
     },
     {
       "name": "Комедия",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-cinema:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "timeout",
-          "playback_attempts": 3
-        },
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        },
-        {
-          "source": "region-eur:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-cinema:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Bollywood HD",
@@ -6385,24 +6358,10 @@
     },
     {
       "name": "Наше HD",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-cinema:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "timeout",
-          "playback_attempts": 3
-        },
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-cinema:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Наше любимое HD",
@@ -6701,19 +6660,10 @@
     },
     {
       "name": "FlixSnip HD",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-cinema:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-cinema:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Trash HD",
@@ -7519,19 +7469,10 @@
     },
     {
       "name": "MM Боевик Classic HD",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-cinema:90",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-cinema:90",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "MM Боевик HD",
@@ -7601,19 +7542,10 @@
     },
     {
       "name": "MM Комедия Classic HD",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-cinema:91",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-cinema:91",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "MM Комедия HD",
@@ -8481,19 +8413,10 @@
     },
     {
       "name": "Museum UHD",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-discovery:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-discovery:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Глазами туриста 4K",
@@ -8515,19 +8438,10 @@
     },
     {
       "name": "Quadro 4K",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-discovery:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-discovery:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Fashion TV UHD",
@@ -8539,7 +8453,7 @@
     {
       "name": "Home 4K",
       "status": "verified",
-      "source": "region-eur:100",
+      "source": "denisskashin-hobby:100",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -8578,29 +8492,10 @@
     },
     {
       "name": "Детский мир",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-children:100",
-          "reason": "http_401",
-          "playback_attempts": 1
-        },
-        {
-          "source": "denisskashin-children:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "connection_reset",
-          "playback_attempts": 3
-        },
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-children:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Мульт HD",
@@ -10228,19 +10123,10 @@
     },
     {
       "name": "KZ | Setanta Sports HD",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:88",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:88",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "KZ | Setanta Sports 1 HD",
@@ -12548,7 +12434,7 @@
     {
       "name": "History2 HD",
       "status": "verified",
-      "source": "region-eur:100",
+      "source": "denisskashin-discovery:100",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -12698,10 +12584,39 @@
     },
     {
       "name": "Телекафе HD",
-      "status": "verified",
-      "source": "denisskashin-hobby:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-hobby:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "jekalich-smtk:100",
+          "reason": "timeout",
+          "playback_attempts": 3
+        },
+        {
+          "source": "original",
+          "reason": "http_403",
+          "playback_attempts": 1
+        },
+        {
+          "source": "iptv-org-ru-alternatives:100",
+          "reason": "video_decode_failed",
+          "playback_attempts": 1
+        },
+        {
+          "source": "iptv-org-ru-alternatives:100",
+          "reason": "http_403",
+          "playback_attempts": 1
+        },
+        {
+          "source": "category-cooking:100",
+          "reason": "timeout",
+          "playback_attempts": 3
+        }
+      ]
     },
     {
       "name": "Глазами туриста HD",
@@ -14713,29 +14628,10 @@
     },
     {
       "name": "DE | Sky Sport News HD",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:90",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        },
-        {
-          "source": "category-sports:90",
-          "reason": "http_403",
-          "playback_attempts": 1
-        },
-        {
-          "source": "category-sports:88",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:90",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "DE | Sky Sport Bundesliga HD",
@@ -15354,19 +15250,10 @@
     },
     {
       "name": "DE | Sky Sport Premier League HD",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:92",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:92",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "DE | Sky Sport Premier League HD (Backup)",
@@ -15435,24 +15322,10 @@
     },
     {
       "name": "DE | Sky Sport Mix HD",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:90",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        },
-        {
-          "source": "category-sports:90",
-          "reason": "http_403",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:90",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "DE | Sky Sport Mix HD (Backup)",
@@ -17448,24 +17321,10 @@
     },
     {
       "name": "UK | Sky Sports Premier League HD",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:94",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "connection_refused",
-          "playback_attempts": 1
-        },
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:94",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "UK | TNT Sport 3 HD",
@@ -17480,24 +17339,10 @@
     },
     {
       "name": "UK | Sky Sports Football HD",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:93",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "connection_refused",
-          "playback_attempts": 1
-        },
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:93",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "UK | Sky Sports Mix HD",
@@ -17551,29 +17396,10 @@
     },
     {
       "name": "UK | Sky Sports News HD",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:88",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        },
-        {
-          "source": "category-sports:91",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "category-sports:88",
-          "reason": "http_403",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:88",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "UK | Sky Sports F1 HD",
@@ -17941,7 +17767,7 @@
     {
       "name": "UK | Nat Geo Wild HD",
       "status": "verified",
-      "source": "cache",
+      "source": "jekalich-smtk:89",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -19861,7 +19687,7 @@
     {
       "name": "TR | Nat Geo Wild HD",
       "status": "verified",
-      "source": "cache",
+      "source": "jekalich-smtk:89",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -20668,65 +20494,17 @@
     },
     {
       "name": "PL | Eleven Sports 1 4K",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:91",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "connection_refused",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "connection_refused",
-          "playback_attempts": 1
-        },
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        },
-        {
-          "source": "category-sports:91",
-          "reason": "connection_reset",
-          "playback_attempts": 3
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:91",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "PL | Eleven Sports 1 HD",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:91",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "connection_refused",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "connection_refused",
-          "playback_attempts": 1
-        },
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        },
-        {
-          "source": "category-sports:91",
-          "reason": "connection_reset",
-          "playback_attempts": 3
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:91",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "PL | Eleven Sports 2 HD",
@@ -22453,7 +22231,7 @@
     {
       "name": "Арис 24",
       "status": "verified",
-      "source": "jekalich-smtk:100",
+      "source": "denisskashin-index:100",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -22822,7 +22600,7 @@
     {
       "name": "Север Нарьян-Мар",
       "status": "verified",
-      "source": "iptv-org-ru-alternatives:100",
+      "source": "denisskashin-index:100",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -22942,19 +22720,10 @@
     },
     {
       "name": "Тивиком Улан-Удэ",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-index:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-index:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Культ Медиа Астрахань",
@@ -23034,42 +22803,30 @@
     {
       "name": "Смайлик ТВ",
       "status": "verified",
-      "source": "jekalich-smtk:100",
+      "source": "denisskashin-children:100",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
     {
       "name": "JimJam",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-children:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-children:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Kids",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-children:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-children:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Liberty Disney",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-children:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-children:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Dreamworks 4K",
@@ -23091,14 +22848,10 @@
     },
     {
       "name": "Пиксар FHD",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-children:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-children:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Liberty Сказки",
@@ -23113,14 +22866,10 @@
     },
     {
       "name": "Disney",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-children:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-children:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "USSR Мультфильм",
@@ -23131,14 +22880,10 @@
     },
     {
       "name": "Весёлая Карусель",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-children:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-children:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Ералаш HD",
@@ -23149,10 +22894,14 @@
     },
     {
       "name": "Anime",
-      "status": "verified",
-      "source": "denisskashin-children:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-children:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Новогодние мультфильмы",
@@ -23163,31 +22912,21 @@
     },
     {
       "name": "Киноман",
-      "status": "verified",
-      "source": "denisskashin-cinema:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
-    },
-    {
-      "name": "ТВ XXI",
       "status": "unverified",
       "attempts": [
         {
           "source": "denisskashin-cinema:100",
           "reason": "http_404",
           "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "connection_refused",
-          "playback_attempts": 1
         }
       ]
+    },
+    {
+      "name": "ТВ XXI",
+      "status": "verified",
+      "source": "denisskashin-cinema:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "AMC",
@@ -23223,10 +22962,14 @@
     },
     {
       "name": "Shot TV",
-      "status": "verified",
-      "source": "denisskashin-cinema:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-cinema:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Кино UHD",
@@ -23260,10 +23003,24 @@
     },
     {
       "name": "Мосфильм. Золотая коллекция",
-      "status": "verified",
-      "source": "denisskashin-cinema:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-cinema:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "jekalich-smtk:100",
+          "reason": "connection_reset",
+          "playback_attempts": 3
+        },
+        {
+          "source": "jekalich-smtk:100",
+          "reason": "connection_refused",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "DetectiveJam",
@@ -23274,31 +23031,47 @@
     },
     {
       "name": "Action",
-      "status": "verified",
-      "source": "denisskashin-cinema:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-cinema:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Comedy",
-      "status": "verified",
-      "source": "denisskashin-cinema:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-cinema:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Criminal",
-      "status": "verified",
-      "source": "denisskashin-cinema:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-cinema:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Fantastic",
-      "status": "verified",
-      "source": "denisskashin-cinema:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-cinema:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Filmystic",
@@ -23309,10 +23082,14 @@
     },
     {
       "name": "Premiere 1",
-      "status": "verified",
-      "source": "denisskashin-cinema:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-cinema:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Premiere 2",
@@ -23337,10 +23114,14 @@
     },
     {
       "name": "Romantic",
-      "status": "verified",
-      "source": "denisskashin-cinema:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-cinema:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Russian",
@@ -23358,10 +23139,14 @@
     },
     {
       "name": "СССР",
-      "status": "verified",
-      "source": "denisskashin-cinema:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-cinema:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Cyber",
@@ -23467,36 +23252,24 @@
     },
     {
       "name": "Marvel",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-cinema:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-cinema:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Netflix 4K",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-cinema:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-cinema:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "South Park",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-cinema:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-cinema:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "XX Век 4K",
@@ -23518,14 +23291,10 @@
     },
     {
       "name": "Короткометражный",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-cinema:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-cinema:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Криминал 4K",
@@ -23536,10 +23305,14 @@
     },
     {
       "name": "Куб 4K",
-      "status": "verified",
-      "source": "denisskashin-cinema:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-cinema:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Мюзикл 4K",
@@ -23630,25 +23403,17 @@
     },
     {
       "name": "USSR Фантастика",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-cinema:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-cinema:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Боевик Classic",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-cinema:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-cinema:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Вестерн",
@@ -23659,14 +23424,10 @@
     },
     {
       "name": "Комедия Classic",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-cinema:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-cinema:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Ужасы Classic",
@@ -23691,17 +23452,25 @@
     },
     {
       "name": "PG VHS HD",
-      "status": "verified",
-      "source": "denisskashin-cinema:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-cinema:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Adventure",
-      "status": "verified",
-      "source": "denisskashin-cinema:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-cinema:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Comedy Woman",
@@ -23712,24 +23481,36 @@
     },
     {
       "name": "VHS",
-      "status": "verified",
-      "source": "denisskashin-cinema:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-cinema:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Боевик",
-      "status": "verified",
-      "source": "denisskashin-cinema:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-cinema:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Военные",
-      "status": "verified",
-      "source": "denisskashin-cinema:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-cinema:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Гарри Поттер",
@@ -23740,10 +23521,14 @@
     },
     {
       "name": "Ужасы VHS",
-      "status": "verified",
-      "source": "denisskashin-cinema:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-cinema:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Megahit",
@@ -23796,10 +23581,14 @@
     },
     {
       "name": "Channel HD",
-      "status": "verified",
-      "source": "denisskashin-cinema:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-cinema:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Crime HD",
@@ -23817,10 +23606,19 @@
     },
     {
       "name": "Insight UHD",
-      "status": "verified",
-      "source": "denisskashin-discovery:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-discovery:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "jekalich-smtk:100",
+          "reason": "connection_refused",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Культ Медиа",
@@ -23838,19 +23636,10 @@
     },
     {
       "name": "Психология",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-discovery:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "blocked_variants",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-discovery:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Univer TV",
@@ -23875,24 +23664,10 @@
     },
     {
       "name": "Наша Сибирь",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-discovery:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "connection_refused",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "connection_refused",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-discovery:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Love Nature",
@@ -23955,19 +23730,10 @@
     },
     {
       "name": "Кухня",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-hobby:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "connection_reset",
-          "playback_attempts": 3
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-hobby:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Food Network",
@@ -24018,7 +23784,7 @@
     {
       "name": "8 канал Беларусь",
       "status": "verified",
-      "source": "jekalich-smtk:100",
+      "source": "denisskashin-index:100",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -24146,10 +23912,14 @@
     },
     {
       "name": "РТР-Планета",
-      "status": "verified",
-      "source": "denisskashin-index:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-index:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "360.RU Новости",
@@ -24188,14 +23958,10 @@
     },
     {
       "name": "OstWest",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-index:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-index:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "10 канал",
@@ -24227,19 +23993,10 @@
     },
     {
       "name": "Афонтово",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-index:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "dns_error",
-          "playback_attempts": 3
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-index:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Вариант V (Владимир)",
@@ -24251,21 +24008,21 @@
     {
       "name": "Волга 24",
       "status": "verified",
-      "source": "jekalich-smtk:100",
+      "source": "denisskashin-index:100",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
     {
       "name": "Восток 24",
       "status": "verified",
-      "source": "jekalich-smtk:100",
+      "source": "denisskashin-index:100",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
     {
       "name": "Доверие",
       "status": "verified",
-      "source": "jekalich-smtk:100",
+      "source": "denisskashin-index:100",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -24292,14 +24049,10 @@
     },
     {
       "name": "Курай ТВ (Уфа)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-index:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-index:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Муром ТВ (Владимир)",
@@ -24318,7 +24071,7 @@
     {
       "name": "НВК Саха",
       "status": "verified",
-      "source": "jekalich-smtk:100",
+      "source": "denisskashin-index:100",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -24342,43 +24095,31 @@
       "attempts": [
         {
           "source": "denisskashin-index:100",
-          "reason": "http_404",
+          "reason": "no_video_track",
           "playback_attempts": 1
         }
       ]
     },
     {
       "name": "ТВК",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-index:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-index:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "ТелеДом (Санкт-Петербург)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-index:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-index:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "ТЕО ТВ (Москва)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-index:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-index:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "PRO100 TV",
@@ -24390,7 +24131,7 @@
     {
       "name": "ТВ Центр",
       "status": "verified",
-      "source": "denisskashin-index:100",
+      "source": "jekalich-smtk:100",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -24431,10 +24172,14 @@
     },
     {
       "name": "Fresh Pop Hits",
-      "status": "verified",
-      "source": "denisskashin-music:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-music:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Play-X Lofi Dreams",
@@ -24444,24 +24189,15 @@
           "source": "denisskashin-music:100",
           "reason": "http_403",
           "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_403",
-          "playback_attempts": 1
         }
       ]
     },
     {
       "name": "BOX Music 4K",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-music:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-music:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Europa Plus Light",
@@ -24494,24 +24230,6 @@
     },
     {
       "name": "Fresh Retro",
-      "status": "verified",
-      "source": "denisskashin-music:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
-    },
-    {
-      "name": "Play-X Vintage Songs",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-music:100",
-          "reason": "http_403",
-          "playback_attempts": 1
-        }
-      ]
-    },
-    {
-      "name": "Восток ТВ",
       "status": "unverified",
       "attempts": [
         {
@@ -24520,6 +24238,20 @@
           "playback_attempts": 1
         }
       ]
+    },
+    {
+      "name": "Play-X Vintage Songs",
+      "status": "verified",
+      "source": "denisskashin-music:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
+    },
+    {
+      "name": "Восток ТВ",
+      "status": "verified",
+      "source": "denisskashin-music:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Best of Dance TV",
@@ -24555,10 +24287,14 @@
     },
     {
       "name": "V Sport Motor",
-      "status": "verified",
-      "source": "denisskashin-sport:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-sport:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "CCTV-Golf & Tennis",
@@ -24639,14 +24375,10 @@
     },
     {
       "name": "Прайм Спорт",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "БНТ 3",
@@ -24685,10 +24417,14 @@
     },
     {
       "name": "Arena Sport",
-      "status": "verified",
-      "source": "denisskashin-sport:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-sport:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "CCTV-Billiards",
@@ -24727,24 +24463,10 @@
     },
     {
       "name": "Eleven Sports 1",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:91",
-          "reason": "connection_refused",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:91",
-          "reason": "connection_refused",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Megogo Спорт HD",
@@ -24783,151 +24505,94 @@
     },
     {
       "name": "Prokop Sport Online 1",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Prokop Sport Online 10",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Prokop Sport Online 11",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Prokop Sport Online 12",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Prokop Sport Online 2",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Prokop Sport Online 3",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Prokop Sport Online 4",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Prokop Sport Online 5",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Prokop Sport Online 6",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Prokop Sport Online 7",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Prokop Sport Online 8",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Prokop Sport Online 9",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Q Sport Kyrgyzstan",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "category-sports:94",
-          "reason": "http_403",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Realitatea Sportiva",
@@ -24952,14 +24617,10 @@
     },
     {
       "name": "Viaplay Sports",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Астрахань.Ru Sport",
@@ -24988,19 +24649,10 @@
     },
     {
       "name": "Q Arena",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "connection_reset",
-          "playback_attempts": 3
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Qazsport",
@@ -25015,36 +24667,24 @@
     },
     {
       "name": "Setanta Qazaqstan",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Sky Sport Mix",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Sky Sport News",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Sport Plus Qazaqstan",
@@ -25090,19 +24730,10 @@
     },
     {
       "name": "Setanta Sports+",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Setanta Sports+ Ukraine",
@@ -25113,35 +24744,17 @@
     },
     {
       "name": "Sky Sports Football",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:93",
-          "reason": "connection_refused",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Sky Sports Premier League",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:94",
-          "reason": "connection_refused",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Хоккей ТВ",
@@ -25166,24 +24779,10 @@
     },
     {
       "name": "Русский Экстрим",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "timeout",
-          "playback_attempts": 3
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "connection_refused",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Serial 4K",
@@ -25194,21 +24793,26 @@
     },
     {
       "name": "Комедийные сериалы",
+      "status": "verified",
+      "source": "denisskashin-tv_series:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
+    },
+    {
+      "name": "Сериалы",
       "status": "unverified",
       "attempts": [
         {
           "source": "denisskashin-tv_series:100",
           "reason": "http_404",
           "playback_attempts": 1
+        },
+        {
+          "source": "jekalich-smtk:92",
+          "reason": "connection_refused",
+          "playback_attempts": 1
         }
       ]
-    },
-    {
-      "name": "Сериалы",
-      "status": "verified",
-      "source": "denisskashin-tv_series:100",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
     },
     {
       "name": "Балабол",
@@ -25219,43 +24823,35 @@
     },
     {
       "name": "Series",
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "denisskashin-tv_series:100",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
+    },
+    {
+      "name": "Однажды в России",
       "status": "verified",
       "source": "denisskashin-tv_series:100",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
     {
-      "name": "Однажды в России",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-tv_series:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
-    },
-    {
       "name": "Сериалы Турции",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-tv_series:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-tv_series:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Уральские пельмени",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-tv_series:100",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-tv_series:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Viasat Kino World",
@@ -25283,7 +24879,7 @@
     {
       "name": "FX HD",
       "status": "verified",
-      "source": "jekalich-smtk:100",
+      "source": "denisskashin-cinema:100",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -26967,7 +26563,7 @@
     {
       "name": "Тивиком HD",
       "status": "verified",
-      "source": "jekalich-smtk:100",
+      "source": "denisskashin-index:100",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -27954,7 +27550,7 @@
     {
       "name": "Спортивный",
       "status": "verified",
-      "source": "category-sports:100",
+      "source": "cache",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -28172,29 +27768,10 @@
     },
     {
       "name": "Eleven Sports 1 HD [PL]",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:91",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "connection_refused",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "connection_refused",
-          "playback_attempts": 1
-        },
-        {
-          "source": "free-tv:91",
-          "reason": "connection_reset",
-          "playback_attempts": 3
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:91",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Eleven Sports 2 HD [PL]",
@@ -28506,19 +28083,10 @@
     },
     {
       "name": "SKY SPORTS PREMIER LEAGUE UK",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:94",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "connection_refused",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:94",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Sky Sports Arena",
@@ -28540,19 +28108,10 @@
     },
     {
       "name": "Sky Sports Football [UK]",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:93",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "jekalich-smtk:100",
-          "reason": "connection_refused",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:93",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Sky Sports Main Event [UK]",
@@ -29097,7 +28656,7 @@
     {
       "name": "Kongress TV (1080p)",
       "status": "verified",
-      "source": "original",
+      "source": "iptv-org-ru-alternatives:100",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -29492,7 +29051,7 @@
     {
       "name": "Soyuzny (576p)",
       "status": "verified",
-      "source": "cache",
+      "source": "original",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -29512,7 +29071,7 @@
       "status": "verified",
       "source": "original",
       "reason": "video_frames_decoded",
-      "playback_attempts": 2
+      "playback_attempts": 1
     },
     {
       "name": "The Explorers (1080p)",
@@ -30455,7 +30014,7 @@
     {
       "name": "FightBox Rossiya",
       "status": "verified",
-      "source": "category-sports:100",
+      "source": "original",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -30524,7 +30083,7 @@
       "status": "verified",
       "source": "original",
       "reason": "video_frames_decoded",
-      "playback_attempts": 2
+      "playback_attempts": 1
     },
     {
       "name": "Muzyka 1 [Not 24/7]",
@@ -30889,7 +30448,7 @@
     {
       "name": "Belsat TV",
       "status": "verified",
-      "source": "cache",
+      "source": "original",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -31346,19 +30905,10 @@
     },
     {
       "name": "Sport (Kyrgyzstan) (480p) [Not 24/7]",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "denisskashin-sport:94",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "denisskashin-sport:94",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "STV (Belarus) (720p)",
@@ -31380,11 +30930,6 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "no_video_track",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
           "reason": "video_decode_failed",
           "playback_attempts": 1
         }
@@ -31642,10 +31187,19 @@
     },
     {
       "name": "Balapan International (1080p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "video_decode_failed",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "video_decode_failed",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Ertis (1080p) [Not 24/7]",
@@ -32299,14 +31853,10 @@
     },
     {
       "name": "PLUSPLUS",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "PravdaTUT (720p)",
@@ -32322,7 +31872,7 @@
     {
       "name": "PravdaTUT Lviv",
       "status": "verified",
-      "source": "cache",
+      "source": "original",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -32443,7 +31993,7 @@
     {
       "name": "Suspilne. Donbas",
       "status": "verified",
-      "source": "original",
+      "source": "cache",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -32788,14 +32338,10 @@
     },
     {
       "name": "Tvoye Kino Hit",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Tvoye Kino Relax",
@@ -32806,14 +32352,10 @@
     },
     {
       "name": "U Travel",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "UPL.TV",
@@ -33568,11 +33110,6 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
           "reason": "http_404",
           "playback_attempts": 1
         }
@@ -35089,19 +34626,10 @@
     },
     {
       "name": "Adult Swim Channel 5 (1080p) [Geo-blocked]",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "timeout",
-          "playback_attempts": 3
-        },
-        {
-          "source": "cache",
-          "reason": "timeout",
-          "playback_attempts": 3
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Adult Swim Dream Corp LLC (1080p) [Geo-blocked]",
@@ -35499,11 +35027,6 @@
           "source": "original",
           "reason": "http_404",
           "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_404",
-          "playback_attempts": 1
         }
       ]
     },
@@ -35512,7 +35035,7 @@
       "status": "verified",
       "source": "original",
       "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "playback_attempts": 2
     },
     {
       "name": "Agro TV (Bulgaria) (480p)",
@@ -36051,10 +35574,14 @@
     },
     {
       "name": "Al Masirah (720p) [Not 24/7]",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Al Masirah Mubacher (642p) [Not 24/7]",
@@ -36310,21 +35837,26 @@
     },
     {
       "name": "Al-Mahdi TV (1080p)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
-    },
-    {
-      "name": "Al-Manar (576p) [Not 24/7]",
       "status": "verified",
       "source": "original",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
+    },
+    {
+      "name": "Al-Manar (576p) [Not 24/7]",
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "tls_error",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "tls_error",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Al-Naeem TV",
@@ -36431,19 +35963,10 @@
     },
     {
       "name": "Alba Carolina TV (1080p)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "AlbKanale Music TV HD (1080p)",
@@ -36852,10 +36375,24 @@
     },
     {
       "name": "Alma TV (576p)",
-      "status": "verified",
-      "source": "cache",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "connection_reset",
+          "playback_attempts": 3
+        },
+        {
+          "source": "cache",
+          "reason": "timeout",
+          "playback_attempts": 3
+        },
+        {
+          "source": "free-tv:100",
+          "reason": "connection_reset",
+          "playback_attempts": 3
+        }
+      ]
     },
     {
       "name": "Almagd TV Middle East (1080p) [Not 24/7]",
@@ -37358,19 +36895,10 @@
     },
     {
       "name": "AMGA TV (720p) [Not 24/7]",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Amigos TV Chiquimula (1080p)",
@@ -37987,10 +37515,14 @@
     },
     {
       "name": "AntenaSport",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Antenna 2 TV (720p)",
@@ -38022,7 +37554,7 @@
       "status": "verified",
       "source": "cache",
       "reason": "video_frames_decoded",
-      "playback_attempts": 2
+      "playback_attempts": 1
     },
     {
       "name": "Antenna Tre (480p) [Geo-blocked]",
@@ -38997,10 +38529,19 @@
     },
     {
       "name": "Atacama Noticias (720p) [Not 24/7]",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Atacama TV",
@@ -39458,10 +38999,14 @@
     },
     {
       "name": "AVA Media (1080p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "video_decode_failed",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "AVA Series",
@@ -39665,7 +39210,7 @@
     {
       "name": "AXN Asia Indonesia (720p)",
       "status": "verified",
-      "source": "category-series:100",
+      "source": "cache",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -40194,26 +39739,21 @@
     },
     {
       "name": "Balaton TV (432p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
-    },
-    {
-      "name": "Balchi TV (1080p)",
       "status": "unverified",
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_404",
-          "playback_attempts": 1
+          "reason": "timeout",
+          "playback_attempts": 3
         }
       ]
+    },
+    {
+      "name": "Balchi TV (1080p)",
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Balikpapan TV (720p)",
@@ -40245,10 +39785,19 @@
     },
     {
       "name": "BAMOS TV (1080p) [Not 24/7]",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_403",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_403",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Banat TV",
@@ -40448,11 +39997,6 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
           "reason": "http_404",
           "playback_attempts": 1
         }
@@ -41235,7 +40779,7 @@
     {
       "name": "beIN Sports 3 (720p)",
       "status": "verified",
-      "source": "original",
+      "source": "cache",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -41288,7 +40832,7 @@
     {
       "name": "beIN Sports (720p)",
       "status": "verified",
-      "source": "original",
+      "source": "cache",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -42181,7 +41725,7 @@
       "status": "verified",
       "source": "original",
       "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "playback_attempts": 2
     },
     {
       "name": "Bike Channel HD (1080p)",
@@ -42619,8 +42163,8 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "connection_reset",
-          "playback_attempts": 3
+          "reason": "http_404",
+          "playback_attempts": 1
         }
       ]
     },
@@ -42795,19 +42339,10 @@
     },
     {
       "name": "Boom TV (1080p)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "timeout",
-          "playback_attempts": 3
-        },
-        {
-          "source": "cache",
-          "reason": "timeout",
-          "playback_attempts": 3
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Boomerang (France) HD (720p)",
@@ -42899,10 +42434,19 @@
     },
     {
       "name": "Bounce (720p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Bounce XL (1080p)",
@@ -43382,14 +42926,10 @@
     },
     {
       "name": "bTV Lady",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "BTV News (1080p)",
@@ -43507,11 +43047,6 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
           "reason": "http_404",
           "playback_attempts": 1
         }
@@ -43938,14 +43473,10 @@
     },
     {
       "name": "Can Tho TV 3 (1080p)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Can Tho TV (1080p)",
@@ -44350,10 +43881,14 @@
     },
     {
       "name": "Canal 5 TV Max (1080p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Canal 6 (Costa Rica) (720p)",
@@ -44445,10 +43980,19 @@
     },
     {
       "name": "Canal 7 Neuquen (1080p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Canal 7 Salta (1080p)",
@@ -44769,10 +44313,24 @@
     },
     {
       "name": "Canal 13 (Chile) (1080p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "free-tv:100",
+          "reason": "timeout",
+          "playback_attempts": 3
+        }
+      ]
     },
     {
       "name": "Canal 13 (Guatemala) (720p)",
@@ -44845,7 +44403,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
+          "reason": "http_403",
           "playback_attempts": 1
         }
       ]
@@ -45022,14 +44580,10 @@
     },
     {
       "name": "Canal 25 Jundiai (404p) [Not 24/7]",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Canal 25 TV Barbastro (1080p)",
@@ -45205,10 +44759,19 @@
     },
     {
       "name": "Canal 70 (1080p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Canal 79 La Costa (240p)",
@@ -45297,10 +44860,14 @@
     },
     {
       "name": "Canal C del Zulia (1080p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_429",
+          "playback_attempts": 3
+        }
+      ]
     },
     {
       "name": "Canal Calima TV (720p)",
@@ -45581,8 +45148,8 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
+          "reason": "http_429",
+          "playback_attempts": 3
         }
       ]
     },
@@ -46448,10 +46015,19 @@
     },
     {
       "name": "Caracol HD2 (1080p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Caracol Internacional (1080p)",
@@ -46647,7 +46223,7 @@
     {
       "name": "Cartoon Network Latin America",
       "status": "verified",
-      "source": "category-animation:100",
+      "source": "cache",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -46771,14 +46347,10 @@
     },
     {
       "name": "CAtv (1080p) [Not 24/7]",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Catve2 (720p)",
@@ -47015,14 +46587,10 @@
     },
     {
       "name": "CBeebies Asia Vietnam (720p)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "CBN Espanol (1080p)",
@@ -47585,10 +47153,19 @@
     },
     {
       "name": "Celebrity Scene TV (720p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_403",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Celestial Movies (576i)",
@@ -47756,7 +47333,7 @@
     {
       "name": "CGTV (720p)",
       "status": "verified",
-      "source": "free-tv:100",
+      "source": "cache",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -47801,14 +47378,10 @@
     },
     {
       "name": "Champion TV",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Chandel TV (720p)",
@@ -48160,11 +47733,6 @@
           "source": "original",
           "reason": "http_404",
           "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_404",
-          "playback_attempts": 1
         }
       ]
     },
@@ -48334,11 +47902,6 @@
           "playback_attempts": 1
         },
         {
-          "source": "cache",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
           "source": "free-tv:100",
           "reason": "http_403",
           "playback_attempts": 1
@@ -48352,10 +47915,19 @@
     },
     {
       "name": "Chiloe Red 25 (720p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "China Channel (720p)",
@@ -48412,10 +47984,14 @@
     },
     {
       "name": "Chithiram (576p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "timeout",
+          "playback_attempts": 3
+        }
+      ]
     },
     {
       "name": "Chocolate FM (720p)",
@@ -48801,8 +48377,8 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
+          "reason": "http_429",
+          "playback_attempts": 3
         }
       ]
     },
@@ -49856,14 +49432,10 @@
     },
     {
       "name": "CNM Noticias (720p)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "CNM TV (720p) [Not 24/7]",
@@ -50006,10 +49578,19 @@
     },
     {
       "name": "Codigo TV (1080p) [Not 24/7]",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "video_decode_failed",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Cold Case Files (1080p) [Geo-blocked]",
@@ -50649,7 +50230,7 @@
     {
       "name": "Cosmos Tv",
       "status": "verified",
-      "source": "category-movies:100",
+      "source": "cache",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -51179,10 +50760,19 @@
     },
     {
       "name": "CTT Canal 49 (1080p) [Not 24/7]",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "CTV 2 Atlantic (720p)",
@@ -51514,8 +51104,8 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "connection_reset",
-          "playback_attempts": 3
+          "reason": "http_404",
+          "playback_attempts": 1
         }
       ]
     },
@@ -52159,19 +51749,10 @@
     },
     {
       "name": "DD Urdu (720p)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "timeout",
-          "playback_attempts": 3
-        },
-        {
-          "source": "free-tv:100",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "DD Uttar Pradesh (720p)",
@@ -53049,7 +52630,7 @@
     {
       "name": "Discovery Family Middle East (720p)",
       "status": "verified",
-      "source": "cache",
+      "source": "original",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -53583,14 +53164,14 @@
     {
       "name": "DMC (720p)",
       "status": "verified",
-      "source": "cache",
+      "source": "original",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
     {
       "name": "DMC Drama (720p)",
       "status": "verified",
-      "source": "cache",
+      "source": "original",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -53765,7 +53346,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "video_decode_failed",
+          "reason": "http_404",
           "playback_attempts": 1
         }
       ]
@@ -53790,24 +53371,10 @@
     },
     {
       "name": "Donna TV (480p)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "tls_error",
-          "playback_attempts": 3
-        },
-        {
-          "source": "cache",
-          "reason": "connection_reset",
-          "playback_attempts": 3
-        },
-        {
-          "source": "free-tv:100",
-          "reason": "connection_reset",
-          "playback_attempts": 3
-        }
-      ]
+      "status": "verified",
+      "source": "free-tv:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Dopa Channel",
@@ -53878,10 +53445,24 @@
     },
     {
       "name": "DR1 (1080p) [Geo-blocked]",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_403",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_403",
+          "playback_attempts": 1
+        },
+        {
+          "source": "free-tv:100",
+          "reason": "http_403",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "DR2 (1080p) [Geo-blocked]",
@@ -54176,14 +53757,10 @@
     },
     {
       "name": "dTVi",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Dubai TV International (1080p)",
@@ -54590,14 +54167,10 @@
     },
     {
       "name": "EbS (1080p)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "timeout",
-          "playback_attempts": 3
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 2
     },
     {
       "name": "EBS Cinema (720p)",
@@ -54925,24 +54498,10 @@
     },
     {
       "name": "El 33 (1080p) [Geo-blocked]",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "timeout",
-          "playback_attempts": 3
-        },
-        {
-          "source": "free-tv:100",
-          "reason": "http_403",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "category-culture:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "El Bilad TV (1080p)",
@@ -55658,14 +55217,10 @@
     },
     {
       "name": "Entuno TV (1080p) [Not 24/7]",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "EPA! TV (720p)",
@@ -55801,10 +55356,14 @@
     },
     {
       "name": "ERT Cosmos Cyprus (1080p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "ERT Kids (1080p) [Geo-blocked]",
@@ -55850,10 +55409,14 @@
     },
     {
       "name": "Esaie 45 Tele",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "video_decode_failed",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Escambia County TV (720p)",
@@ -56057,10 +55620,24 @@
     },
     {
       "name": "ESPN (United States) (432p)",
-      "status": "verified",
-      "source": "cache",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "connection_reset",
+          "playback_attempts": 3
+        },
+        {
+          "source": "cache",
+          "reason": "timeout",
+          "playback_attempts": 3
+        },
+        {
+          "source": "category-sports:100",
+          "reason": "timeout",
+          "playback_attempts": 3
+        }
+      ]
     },
     {
       "name": "ESPN Deportes HD (720p)",
@@ -56111,24 +55688,10 @@
     },
     {
       "name": "Esport3 (1080p) [Geo-blocked]",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        },
-        {
-          "source": "category-sports:100",
-          "reason": "timeout",
-          "playback_attempts": 3
-        },
-        {
-          "source": "free-tv:100",
-          "reason": "http_403",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "category-sports:100",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "eSports Max TV (1080p)",
@@ -56783,14 +56346,10 @@
     },
     {
       "name": "Exploris (576i)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "timeout",
-          "playback_attempts": 3
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Expo Channel (360p)",
@@ -57092,19 +56651,10 @@
     },
     {
       "name": "Faros TV2 (480p) [Geo-blocked]",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_403",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Farovision (720p) [Not 24/7]",
@@ -57263,19 +56813,10 @@
     },
     {
       "name": "FB TV (720p)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "FBI Files",
@@ -57840,10 +57381,14 @@
     },
     {
       "name": "FMTV [Not 24/7]",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "connection_refused",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "FNX (1080p)",
@@ -58346,14 +57891,10 @@
     },
     {
       "name": "Freeform (720p)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "FreeTV Comedy 2",
@@ -58794,10 +58335,19 @@
     },
     {
       "name": "Galactica TV",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Galavision East HD (1080p) [Geo-blocked]",
@@ -58950,10 +58500,19 @@
     },
     {
       "name": "Garabito TV (720p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Garage TV Latin America",
@@ -59771,7 +59330,7 @@
     {
       "name": "Gold TV (576p)",
       "status": "verified",
-      "source": "cache",
+      "source": "free-tv:100",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -59782,7 +59341,7 @@
         {
           "source": "original",
           "reason": "tls_error",
-          "playback_attempts": 1
+          "playback_attempts": 2
         }
       ]
     },
@@ -59904,7 +59463,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_403",
+          "reason": "http_401",
           "playback_attempts": 1
         }
       ]
@@ -60057,7 +59616,7 @@
     {
       "name": "Gospel Truth TV (1080p)",
       "status": "verified",
-      "source": "cache",
+      "source": "original",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -60113,14 +59672,10 @@
     },
     {
       "name": "Grande TV",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Gravitas Movies (1080p)",
@@ -60438,10 +59993,19 @@
     },
     {
       "name": "Guaymate TV (720p) [Not 24/7]",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Gugak TV (1080p)",
@@ -60672,10 +60236,19 @@
     },
     {
       "name": "Hala London (1080p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Hala TV (1080p) [Not 24/7]",
@@ -61907,14 +61480,10 @@
     },
     {
       "name": "HLAJ-DTV (352p) [Not 24/7]",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "HLAM-DTV (720p) [Not 24/7]",
@@ -62079,19 +61648,10 @@
     },
     {
       "name": "HLKJ-DTV",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "HLKU-DTV (360p) [Not 24/7]",
@@ -62124,10 +61684,19 @@
     },
     {
       "name": "Hluttaw S & D",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "timeout",
+          "playback_attempts": 3
+        },
+        {
+          "source": "cache",
+          "reason": "timeout",
+          "playback_attempts": 3
+        }
+      ]
     },
     {
       "name": "HMI PROMZ NEWS (720p)",
@@ -62335,10 +61904,14 @@
     },
     {
       "name": "Hope Channel Africa (1080p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "timeout",
+          "playback_attempts": 3
+        }
+      ]
     },
     {
       "name": "Hope Channel Australia (1080p)",
@@ -62389,17 +61962,25 @@
     },
     {
       "name": "Hope Channel Inter-America (1080p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "timeout",
+          "playback_attempts": 3
+        }
+      ]
     },
     {
       "name": "Hope Channel Inter-America English (1080p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "timeout",
+          "playback_attempts": 3
+        }
+      ]
     },
     {
       "name": "Hope Channel International (1080p)",
@@ -62705,7 +62286,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
+          "reason": "video_decode_failed",
           "playback_attempts": 1
         }
       ]
@@ -62730,7 +62311,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
+          "reason": "video_decode_failed",
           "playback_attempts": 1
         }
       ]
@@ -62741,7 +62322,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
+          "reason": "video_decode_failed",
           "playback_attempts": 1
         }
       ]
@@ -62752,7 +62333,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
+          "reason": "video_decode_failed",
           "playback_attempts": 1
         }
       ]
@@ -62784,7 +62365,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
+          "reason": "video_decode_failed",
           "playback_attempts": 1
         }
       ]
@@ -63229,7 +62810,7 @@
         },
         {
           "source": "free-tv:100",
-          "reason": "http_403",
+          "reason": "video_decode_failed",
           "playback_attempts": 1
         }
       ]
@@ -63463,10 +63044,14 @@
     },
     {
       "name": "Imas TV Ciudad Real (1080p) [Not 24/7]",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Imedi TV (1080p)",
@@ -64488,7 +64073,7 @@
         {
           "source": "free-tv:100",
           "reason": "http_404",
-          "playback_attempts": 1
+          "playback_attempts": 2
         }
       ]
     },
@@ -64941,11 +64526,6 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
           "reason": "http_404",
           "playback_attempts": 1
         }
@@ -66194,10 +65774,14 @@
     },
     {
       "name": "KandelaTV (480p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Kangba TV",
@@ -66430,10 +66014,19 @@
     },
     {
       "name": "KBP Times (1080p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "KBRI-8 (720p)",
@@ -67647,30 +67240,17 @@
     },
     {
       "name": "La 2 (720p)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "timeout",
-          "playback_attempts": 3
-        },
-        {
-          "source": "free-tv:100",
-          "reason": "timeout",
-          "playback_attempts": 3
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "La 2 Canarias (720p)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "timeout",
-          "playback_attempts": 3
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "La 2 Catalunya (720p)",
@@ -67903,7 +67483,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
+          "reason": "http_403",
           "playback_attempts": 1
         }
       ]
@@ -67975,7 +67555,7 @@
     {
       "name": "La Top 107.7 (720p)",
       "status": "verified",
-      "source": "cache",
+      "source": "original",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -68304,11 +67884,6 @@
           "source": "original",
           "reason": "http_404",
           "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_404",
-          "playback_attempts": 1
         }
       ]
     },
@@ -68399,10 +67974,19 @@
     },
     {
       "name": "Laura Dave Media TV (720p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "timeout",
+          "playback_attempts": 3
+        },
+        {
+          "source": "cache",
+          "reason": "timeout",
+          "playback_attempts": 3
+        }
+      ]
     },
     {
       "name": "Lausitzwelle (1080p)",
@@ -69076,10 +68660,19 @@
     },
     {
       "name": "Lixdof TV (720p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "LLBN His Light (720p)",
@@ -69853,7 +69446,7 @@
         {
           "source": "original",
           "reason": "video_decode_failed",
-          "playback_attempts": 2
+          "playback_attempts": 1
         }
       ]
     },
@@ -71024,10 +70617,14 @@
     },
     {
       "name": "Max One",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "timeout",
+          "playback_attempts": 3
+        }
+      ]
     },
     {
       "name": "Max TV (1080p)",
@@ -71109,14 +70706,10 @@
     },
     {
       "name": "Maya TV",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Mazhavil Manorama (576p)",
@@ -71617,10 +71210,14 @@
     },
     {
       "name": "Media Vision Live TV (576p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Mediaset Extra (540p)",
@@ -72012,7 +71609,7 @@
       "status": "verified",
       "source": "original",
       "reason": "video_frames_decoded",
-      "playback_attempts": 2
+      "playback_attempts": 1
     },
     {
       "name": "MerweTV (720p)",
@@ -72299,19 +71896,10 @@
     },
     {
       "name": "Miavision TV (1080p) [Not 24/7]",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Microvision 10 (720p) [Not 24/7]",
@@ -73213,10 +72801,19 @@
     },
     {
       "name": "Morning Cloud TV (720p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "MorroTV (720p) [Not 24/7]",
@@ -73461,38 +73058,47 @@
     },
     {
       "name": "MRTV",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "timeout",
+          "playback_attempts": 3
+        },
+        {
+          "source": "cache",
+          "reason": "timeout",
+          "playback_attempts": 3
+        }
+      ]
     },
     {
       "name": "MRTV Entertainment",
       "status": "verified",
-      "source": "original",
+      "source": "cache",
       "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "playback_attempts": 2
     },
     {
       "name": "MRTV Farmer",
       "status": "verified",
-      "source": "original",
+      "source": "cache",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
     {
       "name": "MRTV News",
       "status": "verified",
-      "source": "original",
+      "source": "cache",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
     {
       "name": "MRTV NRC",
       "status": "verified",
-      "source": "original",
+      "source": "cache",
       "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "playback_attempts": 2
     },
     {
       "name": "MRTV Sports [Not 24/7]",
@@ -73900,11 +73506,6 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
           "reason": "http_404",
           "playback_attempts": 1
         }
@@ -74665,14 +74266,10 @@
     },
     {
       "name": "NACTV",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "connection_reset",
-          "playback_attempts": 3
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Nada Es Imposible TV",
@@ -75165,10 +74762,19 @@
     },
     {
       "name": "Navarrete Television (1080p) [Not 24/7]",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Navo (576p)",
@@ -76641,8 +76247,8 @@
         },
         {
           "source": "lang-eng:100",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
+          "reason": "http_429",
+          "playback_attempts": 3
         }
       ]
     },
@@ -77077,11 +76683,6 @@
           "source": "original",
           "reason": "http_403",
           "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_403",
-          "playback_attempts": 1
         }
       ]
     },
@@ -77425,14 +77026,10 @@
     },
     {
       "name": "Nova News",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Nova TV (1080p)",
@@ -77626,19 +77223,10 @@
     },
     {
       "name": "NRG 91 (720p) [Not 24/7]",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "connection_reset",
-          "playback_attempts": 3
-        },
-        {
-          "source": "cache",
-          "reason": "connection_refused",
-          "playback_attempts": 2
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "NRJ Hits",
@@ -77733,8 +77321,8 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "tls_error",
-          "playback_attempts": 1
+          "reason": "connection_reset",
+          "playback_attempts": 3
         }
       ]
     },
@@ -77744,8 +77332,8 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "tls_error",
-          "playback_attempts": 1
+          "reason": "connection_reset",
+          "playback_attempts": 3
         }
       ]
     },
@@ -77863,10 +77451,14 @@
     },
     {
       "name": "NTV (Cambodia)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "NTV (Canada) CJON-DT (480p)",
@@ -77930,7 +77522,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_403",
+          "reason": "http_404",
           "playback_attempts": 1
         }
       ]
@@ -78038,11 +77630,6 @@
           "source": "original",
           "reason": "http_403",
           "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_403",
-          "playback_attempts": 1
         }
       ]
     },
@@ -78052,11 +77639,6 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
           "reason": "http_403",
           "playback_attempts": 1
         }
@@ -78070,11 +77652,6 @@
           "source": "original",
           "reason": "http_403",
           "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_403",
-          "playback_attempts": 1
         }
       ]
     },
@@ -78084,11 +77661,6 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
           "reason": "http_403",
           "playback_attempts": 1
         }
@@ -78252,9 +77824,9 @@
     {
       "name": "Odeon 24 (576p)",
       "status": "verified",
-      "source": "original",
+      "source": "cache",
       "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "playback_attempts": 3
     },
     {
       "name": "Odisea TV (720p)",
@@ -78871,14 +78443,10 @@
     },
     {
       "name": "ON Golf (1080p)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "ON Info TV (1080p)",
@@ -79676,10 +79244,14 @@
     },
     {
       "name": "Oviedo TV",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "OWN (720p)",
@@ -80097,8 +79669,8 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "connection_refused",
-          "playback_attempts": 1
+          "reason": "connection_reset",
+          "playback_attempts": 3
         }
       ]
     },
@@ -80327,7 +79899,7 @@
       "status": "verified",
       "source": "original",
       "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "playback_attempts": 2
     },
     {
       "name": "Pax TV",
@@ -83854,14 +83426,10 @@
     },
     {
       "name": "Powran Media (720p) [Not 24/7]",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "PPP TV (1080p)",
@@ -84008,11 +83576,6 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
           "reason": "http_404",
           "playback_attempts": 1
         }
@@ -84430,11 +83993,6 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "timeout",
-          "playback_attempts": 3
-        },
-        {
-          "source": "cache",
           "reason": "timeout",
           "playback_attempts": 3
         }
@@ -85431,7 +84989,7 @@
         {
           "source": "original",
           "reason": "video_decode_failed",
-          "playback_attempts": 2
+          "playback_attempts": 1
         }
       ]
     },
@@ -85483,7 +85041,7 @@
       "status": "verified",
       "source": "original",
       "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "playback_attempts": 3
     },
     {
       "name": "Radar Tasikmalaya TV (720p) [Not 24/7]",
@@ -86141,10 +85699,19 @@
     },
     {
       "name": "Radio Pudahuel (720p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_403",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Radio Punto Rojo 89.7 FM Guayaquil (1080p)",
@@ -86395,7 +85962,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "connection_refused",
+          "reason": "http_404",
           "playback_attempts": 1
         }
       ]
@@ -86425,7 +85992,7 @@
     {
       "name": "Radio Tele Sentinel (720p)",
       "status": "verified",
-      "source": "cache",
+      "source": "original",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -86435,7 +86002,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "connection_refused",
+          "reason": "http_404",
           "playback_attempts": 1
         }
       ]
@@ -86503,10 +86070,19 @@
     },
     {
       "name": "Radio TV Mega (720p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Radio TV Neuquen (720p) [Not 24/7]",
@@ -86520,7 +86096,7 @@
       "status": "verified",
       "source": "original",
       "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "playback_attempts": 2
     },
     {
       "name": "Radio UNIACC (720p)",
@@ -86913,11 +86489,6 @@
           "source": "original",
           "reason": "http_404",
           "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_404",
-          "playback_attempts": 1
         }
       ]
     },
@@ -86941,11 +86512,6 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
           "reason": "http_404",
           "playback_attempts": 1
         }
@@ -86985,11 +86551,6 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
           "reason": "http_404",
           "playback_attempts": 1
         }
@@ -88166,14 +87727,10 @@
     },
     {
       "name": "Rev and Roll (720p)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "REV'N Action (720p) [Geo-blocked]",
@@ -88526,10 +88083,19 @@
     },
     {
       "name": "RL PRO TV (480p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "video_decode_failed",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "video_decode_failed",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "RLW TV (576p) [Not 24/7]",
@@ -89010,7 +88576,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
+          "reason": "http_403",
           "playback_attempts": 1
         }
       ]
@@ -89373,10 +88939,24 @@
     },
     {
       "name": "RTP 1 (720p) [Not 24/7]",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "video_decode_failed",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "video_decode_failed",
+          "playback_attempts": 1
+        },
+        {
+          "source": "free-tv:100",
+          "reason": "video_decode_failed",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "RTP 2 (720p) [Not 24/7]",
@@ -89424,20 +89004,6 @@
     },
     {
       "name": "RTP Africa (504p) [Not 24/7]",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
-    },
-    {
-      "name": "RTP Madeira SD (504p) [Not 24/7]",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
-    },
-    {
-      "name": "RTP Memoria (504p) [Not 24/7]",
       "status": "unverified",
       "attempts": [
         {
@@ -89456,6 +89022,20 @@
           "playback_attempts": 1
         }
       ]
+    },
+    {
+      "name": "RTP Madeira SD (504p) [Not 24/7]",
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
+    },
+    {
+      "name": "RTP Memoria (504p) [Not 24/7]",
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "RTP Mundo (576p)",
@@ -90045,8 +89625,8 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "connection_reset",
-          "playback_attempts": 3
+          "reason": "http_404",
+          "playback_attempts": 1
         }
       ]
     },
@@ -90857,10 +90437,14 @@
     },
     {
       "name": "Sangkem TV",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "video_decode_failed",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Sanjha TV (1080p)",
@@ -91203,11 +90787,6 @@
           "source": "original",
           "reason": "http_403",
           "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_403",
-          "playback_attempts": 1
         }
       ]
     },
@@ -91521,11 +91100,6 @@
           "source": "original",
           "reason": "http_403",
           "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_403",
-          "playback_attempts": 1
         }
       ]
     },
@@ -91641,10 +91215,14 @@
     },
     {
       "name": "Senales TV",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Senato TV (1080p)",
@@ -91697,14 +91275,10 @@
     },
     {
       "name": "Sensacion Costa (1080p)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Senses TV (1080p)",
@@ -93719,19 +93293,10 @@
     },
     {
       "name": "Sony One Blacklist (1080p)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Sony One Favoris (1080p)",
@@ -94092,10 +93657,14 @@
     },
     {
       "name": "Spacetoon Turkey (720p) [Not 24/7]",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Spark TV (Uganda) (1080p)",
@@ -95795,19 +95364,10 @@
     },
     {
       "name": "Suriyan TV (576p)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Survivor (1080p)",
@@ -96175,7 +95735,7 @@
         {
           "source": "original",
           "reason": "tls_error",
-          "playback_attempts": 2
+          "playback_attempts": 1
         }
       ]
     },
@@ -96228,9 +95788,9 @@
     {
       "name": "TA3",
       "status": "verified",
-      "source": "free-tv:100",
+      "source": "cache",
       "reason": "video_frames_decoded",
-      "playback_attempts": 2
+      "playback_attempts": 1
     },
     {
       "name": "Taaza TV (720p)",
@@ -96898,19 +96458,10 @@
     },
     {
       "name": "Tea TV (720p)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Teatro TV (720p)",
@@ -97037,7 +96588,7 @@
     {
       "name": "Tele 1 (1080p)",
       "status": "verified",
-      "source": "cache",
+      "source": "original",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -97461,19 +97012,10 @@
     },
     {
       "name": "TeleBendicion (720p) [Not 24/7]",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "TeleBilbao (384p)",
@@ -97499,10 +97041,19 @@
     },
     {
       "name": "Telebolivar (720p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "TeleBrunca (720p) [Not 24/7]",
@@ -97584,10 +97135,14 @@
     },
     {
       "name": "Telecentro (Venezuela) (480p) [Not 24/7]",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "connection_reset",
+          "playback_attempts": 3
+        }
+      ]
     },
     {
       "name": "TeleCibaoHD (720p) [Not 24/7]",
@@ -97695,10 +97250,14 @@
     },
     {
       "name": "Telecosta (720p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Telecyan (720p)",
@@ -97845,10 +97404,19 @@
     },
     {
       "name": "Teleguarico (1280p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "TeleHit (1080p)",
@@ -98685,10 +98253,19 @@
     },
     {
       "name": "Televisao Academica (576i)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Television Aranda de Duero (720p)",
@@ -100204,10 +99781,19 @@
     },
     {
       "name": "TLC Arabia (1080p)",
-      "status": "verified",
-      "source": "cache",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "no_video_track",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "TLC Latin America (1080p)",
@@ -101043,10 +100629,14 @@
     },
     {
       "name": "Traditional TV (1080p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "video_decode_failed",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Trailers UK (1080p)",
@@ -101287,11 +100877,6 @@
           "source": "original",
           "reason": "http_403",
           "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_403",
-          "playback_attempts": 1
         }
       ]
     },
@@ -101373,10 +100958,19 @@
     },
     {
       "name": "TRT 1 (1440p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_403",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_403",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "TRT 2 (1440p) [Geo-blocked]",
@@ -101402,11 +100996,6 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
           "reason": "http_404",
           "playback_attempts": 1
         }
@@ -101465,19 +101054,10 @@
     },
     {
       "name": "TRT Genc (1440p) [Geo-blocked]",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_403",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "TRT Haber (720p)",
@@ -102623,10 +102203,19 @@
     },
     {
       "name": "TV Arapuan (720p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "TV Arberia 3 Femije (720p)",
@@ -102984,19 +102573,10 @@
     },
     {
       "name": "TV Centro 27.2 HD (720p)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "TV Centro HD (720p)",
@@ -104010,14 +103590,10 @@
     },
     {
       "name": "TV Mu (720p) [Not 24/7]",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "TV Mulhouse (1080p)",
@@ -104121,7 +103697,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_401",
+          "reason": "http_404",
           "playback_attempts": 1
         }
       ]
@@ -104337,11 +103913,6 @@
           "source": "original",
           "reason": "http_404",
           "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_404",
-          "playback_attempts": 1
         }
       ]
     },
@@ -104480,11 +104051,6 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_403",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
           "reason": "http_403",
           "playback_attempts": 1
         }
@@ -104632,10 +104198,19 @@
     },
     {
       "name": "TV Show Oruro (720p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "TV Shumen",
@@ -105157,7 +104732,7 @@
       "status": "verified",
       "source": "original",
       "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "playback_attempts": 2
     },
     {
       "name": "TV+ Chincha (720p)",
@@ -105179,7 +104754,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "no_video_track",
+          "reason": "video_decode_failed",
           "playback_attempts": 1
         }
       ]
@@ -105438,10 +105013,19 @@
     },
     {
       "name": "TVE Bahia (1080p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "connection_reset",
+          "playback_attempts": 3
+        },
+        {
+          "source": "cache",
+          "reason": "connection_reset",
+          "playback_attempts": 3
+        }
+      ]
     },
     {
       "name": "TVE Internacional America (720p)",
@@ -105475,10 +105059,24 @@
     },
     {
       "name": "TVE RS (1080p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "connection_reset",
+          "playback_attempts": 3
+        },
+        {
+          "source": "cache",
+          "reason": "connection_reset",
+          "playback_attempts": 3
+        },
+        {
+          "source": "free-tv:100",
+          "reason": "connection_reset",
+          "playback_attempts": 3
+        }
+      ]
     },
     {
       "name": "TVE Star (576p)",
@@ -105571,21 +105169,21 @@
     {
       "name": "TVI (720p)",
       "status": "verified",
-      "source": "original",
+      "source": "cache",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
     {
       "name": "TVI Ficcao (720p)",
       "status": "verified",
-      "source": "original",
+      "source": "cache",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
     {
       "name": "TVI Reality (720p) [Not 24/7]",
       "status": "verified",
-      "source": "original",
+      "source": "cache",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -105885,11 +105483,6 @@
           "playback_attempts": 1
         },
         {
-          "source": "cache",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
           "source": "free-tv:100",
           "reason": "video_decode_failed",
           "playback_attempts": 1
@@ -106041,11 +105634,6 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "timeout",
-          "playback_attempts": 3
-        },
-        {
-          "source": "cache",
           "reason": "timeout",
           "playback_attempts": 3
         }
@@ -106625,14 +106213,10 @@
     },
     {
       "name": "TVSat (576p) [Not 24/7]",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "timeout",
-          "playback_attempts": 3
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "TVSN (1080p)",
@@ -107474,7 +107058,7 @@
     {
       "name": "Unsolved Mysteries (720p)",
       "status": "verified",
-      "source": "cache",
+      "source": "original",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -107562,10 +107146,19 @@
     },
     {
       "name": "Urbano TV (720p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Urejesho TV Africa (360p) [Not 24/7]",
@@ -107967,10 +107560,19 @@
     },
     {
       "name": "Varzesh TV (1082p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "timeout",
+          "playback_attempts": 3
+        },
+        {
+          "source": "cache",
+          "reason": "timeout",
+          "playback_attempts": 3
+        }
+      ]
     },
     {
       "name": "Vasanth TV (576p)",
@@ -108751,7 +108353,7 @@
     {
       "name": "Vintage Music (720p)",
       "status": "verified",
-      "source": "original",
+      "source": "cache",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -108872,11 +108474,6 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
           "reason": "http_404",
           "playback_attempts": 1
         }
@@ -109120,7 +108717,7 @@
         {
           "source": "original",
           "reason": "video_decode_failed",
-          "playback_attempts": 2
+          "playback_attempts": 1
         }
       ]
     },
@@ -109260,7 +108857,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
+          "reason": "video_decode_failed",
           "playback_attempts": 1
         }
       ]
@@ -109287,7 +108884,7 @@
         },
         {
           "source": "region-asia:100",
-          "reason": "http_404",
+          "reason": "video_decode_failed",
           "playback_attempts": 1
         }
       ]
@@ -109298,7 +108895,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
+          "reason": "video_decode_failed",
           "playback_attempts": 1
         }
       ]
@@ -109309,7 +108906,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
+          "reason": "video_decode_failed",
           "playback_attempts": 1
         }
       ]
@@ -109320,7 +108917,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
+          "reason": "video_decode_failed",
           "playback_attempts": 1
         }
       ]
@@ -109331,7 +108928,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
+          "reason": "video_decode_failed",
           "playback_attempts": 1
         }
       ]
@@ -109342,7 +108939,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
+          "reason": "video_decode_failed",
           "playback_attempts": 1
         }
       ]
@@ -109353,7 +108950,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
+          "reason": "video_decode_failed",
           "playback_attempts": 1
         }
       ]
@@ -109364,7 +108961,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
+          "reason": "video_decode_failed",
           "playback_attempts": 1
         }
       ]
@@ -109375,7 +108972,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
+          "reason": "video_decode_failed",
           "playback_attempts": 1
         }
       ]
@@ -109386,7 +108983,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
+          "reason": "video_decode_failed",
           "playback_attempts": 1
         }
       ]
@@ -109634,11 +109231,6 @@
           "source": "original",
           "reason": "http_403",
           "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_403",
-          "playback_attempts": 1
         }
       ]
     },
@@ -109799,7 +109391,7 @@
       "status": "verified",
       "source": "original",
       "reason": "video_frames_decoded",
-      "playback_attempts": 2
+      "playback_attempts": 1
     },
     {
       "name": "Wayanad Vision Movies (720p)",
@@ -110753,7 +110345,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "connection_reset",
+          "reason": "timeout",
           "playback_attempts": 3
         }
       ]
@@ -110764,7 +110356,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "connection_reset",
+          "reason": "timeout",
           "playback_attempts": 3
         }
       ]
@@ -110821,10 +110413,19 @@
     },
     {
       "name": "XPTV1 (720p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "XPTV2 (720p)",
@@ -110854,7 +110455,7 @@
     {
       "name": "Xtra Tv (720p) [Not 24/7]",
       "status": "verified",
-      "source": "free-tv:93",
+      "source": "original",
       "reason": "video_frames_decoded",
       "playback_attempts": 1
     },
@@ -111394,10 +110995,19 @@
     },
     {
       "name": "ZB Cinema (1080p)",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "ZB Music (720p)",
@@ -111706,7 +111316,7 @@
       "status": "verified",
       "source": "original",
       "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "playback_attempts": 2
     },
     {
       "name": "Zhejiang Satellite TV (1080p)",
@@ -111735,10 +111345,19 @@
     },
     {
       "name": "Zindagi TV (576p) [Not 24/7]",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_403",
+          "playback_attempts": 1
+        },
+        {
+          "source": "cache",
+          "reason": "http_403",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Zingabad (1080p)",
@@ -111763,14 +111382,10 @@
     },
     {
       "name": "Zjarr TV (360p)",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "ZNS-TV (1080p)",
@@ -112873,7 +112488,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "video_decode_failed",
+          "reason": "http_403",
           "playback_attempts": 1
         }
       ]
@@ -113001,7 +112616,7 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
+          "reason": "video_decode_failed",
           "playback_attempts": 1
         }
       ]
@@ -113573,14 +113188,10 @@
     },
     {
       "name": "ERT Sports 2",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "ERT Sports 3",
@@ -113591,14 +113202,10 @@
     },
     {
       "name": "ERT Sports 4",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "MAK TV",
@@ -113899,10 +113506,14 @@
     },
     {
       "name": "EWTN TV",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "timeout",
+          "playback_attempts": 3
+        }
+      ]
     },
     {
       "name": "DikhTv Ⓨ",
@@ -113970,6 +113581,20 @@
     },
     {
       "name": "FehérvárTV",
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
+    },
+    {
+      "name": "AlföldTV",
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
+    },
+    {
+      "name": "Halom TV",
       "status": "verified",
       "source": "original",
       "reason": "video_frames_decoded",
@@ -114207,6 +113832,36 @@
       "attempts": [
         {
           "source": "original",
+          "reason": "video_decode_failed",
+          "playback_attempts": 1
+        },
+        {
+          "source": "free-tv:100",
+          "reason": "video_decode_failed",
+          "playback_attempts": 1
+        },
+        {
+          "source": "free-tv:100",
+          "reason": "video_decode_failed",
+          "playback_attempts": 1
+        },
+        {
+          "source": "free-tv:100",
+          "reason": "video_decode_failed",
+          "playback_attempts": 1
+        },
+        {
+          "source": "free-tv:100",
+          "reason": "video_decode_failed",
+          "playback_attempts": 1
+        },
+        {
+          "source": "free-tv:100",
+          "reason": "video_decode_failed",
+          "playback_attempts": 1
+        },
+        {
+          "source": "free-tv:100",
           "reason": "video_decode_failed",
           "playback_attempts": 1
         },
@@ -114884,11 +114539,6 @@
           "source": "original",
           "reason": "http_404",
           "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_404",
-          "playback_attempts": 1
         }
       ]
     },
@@ -115399,10 +115049,14 @@
     },
     {
       "name": "Nuova Tv 1",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Nuova Tv 2",
@@ -115720,19 +115374,10 @@
     },
     {
       "name": "Ran Friul",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "video_decode_failed",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "RDE Tv",
@@ -116463,19 +116108,10 @@
     },
     {
       "name": "Telecity Piemonte",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "connection_reset",
-          "playback_attempts": 3
-        },
-        {
-          "source": "cache",
-          "reason": "connection_reset",
-          "playback_attempts": 3
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "Telecity Valle D'Aosta",
@@ -116483,11 +116119,6 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "connection_reset",
-          "playback_attempts": 3
-        },
-        {
-          "source": "cache",
           "reason": "connection_reset",
           "playback_attempts": 3
         }
@@ -116509,7 +116140,7 @@
       "status": "verified",
       "source": "cache",
       "reason": "video_frames_decoded",
-      "playback_attempts": 3
+      "playback_attempts": 2
     },
     {
       "name": "Teleiblea",
@@ -116528,8 +116159,8 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "tls_error",
-          "playback_attempts": 1
+          "reason": "connection_reset",
+          "playback_attempts": 3
         }
       ]
     },
@@ -116546,8 +116177,8 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "tls_error",
-          "playback_attempts": 1
+          "reason": "connection_reset",
+          "playback_attempts": 3
         },
         {
           "source": "free-tv:100",
@@ -117199,19 +116830,10 @@
     },
     {
       "name": "JIBS TV",
-      "status": "unverified",
-      "attempts": [
-        {
-          "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
-        },
-        {
-          "source": "cache",
-          "reason": "http_404",
-          "playback_attempts": 1
-        }
-      ]
+      "status": "verified",
+      "source": "original",
+      "reason": "video_frames_decoded",
+      "playback_attempts": 1
     },
     {
       "name": "OBS TV",
@@ -117782,17 +117404,21 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "http_404",
-          "playback_attempts": 1
+          "reason": "connection_reset",
+          "playback_attempts": 3
         }
       ]
     },
     {
       "name": "Qatar Television The Holy Quran",
-      "status": "verified",
-      "source": "original",
-      "reason": "video_frames_decoded",
-      "playback_attempts": 1
+      "status": "unverified",
+      "attempts": [
+        {
+          "source": "original",
+          "reason": "http_404",
+          "playback_attempts": 1
+        }
+      ]
     },
     {
       "name": "Пятый канал Ⓢ",
@@ -118575,8 +118201,8 @@
       "attempts": [
         {
           "source": "original",
-          "reason": "timeout",
-          "playback_attempts": 3
+          "reason": "video_decode_failed",
+          "playback_attempts": 1
         }
       ]
     },
@@ -120453,20 +120079,20 @@
     }
   ],
   "checks": {
-    "http_403": 2180,
-    "video_frames_decoded": 8336,
-    "video_decode_failed": 763,
-    "timeout": 128,
-    "connection_refused": 336,
-    "connection_reset": 816,
-    "http_404": 961,
-    "http_401": 43,
-    "blocked_variants": 19,
-    "tls_error": 169,
-    "no_video_track": 56,
-    "dns_error": 239,
+    "http_403": 2159,
+    "video_frames_decoded": 8349,
+    "video_decode_failed": 770,
+    "timeout": 134,
+    "connection_refused": 330,
+    "http_404": 924,
+    "connection_reset": 814,
+    "no_video_track": 57,
+    "http_401": 44,
+    "blocked_variants": 18,
+    "tls_error": 167,
+    "dns_error": 238,
     "KeyError": 2,
-    "http_429": 8,
+    "http_429": 13,
     "AttributeError": 3
   }
 }
